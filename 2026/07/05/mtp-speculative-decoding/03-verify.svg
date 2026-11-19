@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 3  一次验证同时得到两个位置的输出" xmlns="http://www.w3.org/2000/svg" width="1400" height="950" viewBox="0 0 1400 950" role="img">
+  <title>图 3  一次验证同时得到两个位置的输出</title>
+  <desc>教学例子采用贪心解码；输入位置与“预测下一词”的位置错开一步。</desc>
+  <rect x="0" y="0" width="1400" height="950" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 3  一次验证同时得到两个位置的输出</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">教学例子采用贪心解码；输入位置与“预测下一词”的位置错开一步。</text>
+  <rect x="460" y="160" width="480" height="110" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="700.0" y="196.54" fill="#19324B">主模型一次前向</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="700.0" y="233.46" fill="#19324B">同时输入：北京、旅游</text>
+  <rect x="60" y="355" width="540" height="155" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="330.0" y="394.16" fill="#19324B">北京位置的输出</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="330.0" y="432.5" fill="#19324B">下一词应是：旅游</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="330.0" y="470.84000000000003" fill="#19324B">不能看后面的旅游输入</text>
+  <rect x="800" y="355" width="540" height="155" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="1070.0" y="394.16" fill="#19324B">旅游位置的输出</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="1070.0" y="432.5" fill="#19324B">下一词应是：。</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="1070.0" y="470.84000000000003" fill="#19324B">可以看前面的北京输入</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="590,270 590,310 330,310 330,355" fill="none" stroke="#2773B0" />
+  <polygon points="330,355 336.0,343.0 324.0,343.0" fill="#2773B0" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="810,270 810,310 1070,310 1070,355" fill="none" stroke="#2773B0" />
+  <polygon points="1070,355 1076.0,343.0 1064.0,343.0" fill="#2773B0" />
+  <rect x="60" y="590" width="540" height="95" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="330.0" y="619.0400000000001" fill="#19324B">与草稿一致</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="330.0" y="655.96" fill="#19324B">接受旅游</text>
+  <rect x="800" y="590" width="540" height="95" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1070.0" y="619.0400000000001" fill="#19324B">仅在旅游被接受后</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1070.0" y="655.96" fill="#19324B">句号才可作为 bonus 输出</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="330,510 330,590" fill="none" stroke="#16836F" />
+  <polygon points="330,590 336.0,578.0 324.0,578.0" fill="#16836F" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="1070,510 1070,590" fill="none" stroke="#16836F" />
+  <polygon points="1070,590 1076.0,578.0 1064.0,578.0" fill="#16836F" />
+  <rect x="60" y="765" width="1280" height="85" rx="14" fill="#FFF2DF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="700.0" y="807.5" fill="#19324B">如果主模型选择“工作”：丢掉“旅游”，也丢掉其条件下算出的句号。</text>
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,885 1340,885" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="914.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>

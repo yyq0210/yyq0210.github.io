@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 4  省的是串行等待而不是一半模型层" xmlns="http://www.w3.org/2000/svg" width="1400" height="740" viewBox="0 0 1400 740" role="img">
+  <title>图 4  省的是串行等待而不是一半模型层</title>
+  <desc>比较起点相同：北京已经确定。图中只画依赖，不按毫秒比例绘制。</desc>
+  <rect x="0" y="0" width="1400" height="740" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 4  省的是串行等待而不是一半模型层</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">比较起点相同：北京已经确定。图中只画依赖，不按毫秒比例绘制。</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="29" dominant-baseline="central" text-anchor="middle" x="155.0" y="235.0" fill="#2773B0">普通解码</text>
+  <rect x="300" y="180" width="420" height="120" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="510.0" y="221.54" fill="#19324B">完整主模型处理北京</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="510.0" y="258.46" fill="#19324B">输出旅游</text>
+  <rect x="900" y="180" width="420" height="120" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1110.0" y="221.54" fill="#19324B">完整主模型处理旅游</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1110.0" y="258.46" fill="#19324B">输出句号</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="720,240 900,240" fill="none" stroke="#2773B0" />
+  <polygon points="900,240 888.0,234.0 888.0,246.0" fill="#2773B0" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="29" dominant-baseline="central" text-anchor="middle" x="165.0" y="445.0" fill="#16836F">MTP 猜对时</text>
+  <rect x="300" y="390" width="300" height="120" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="450.0" y="431.53999999999996" fill="#19324B">轻量 MTP</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="450.0" y="468.46" fill="#19324B">先猜旅游</text>
+  <rect x="770" y="390" width="550" height="120" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1045.0" y="431.53999999999996" fill="#19324B">主模型批量处理北京和旅游</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1045.0" y="468.46" fill="#19324B">确认旅游，同时给出句号</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="600,450 770,450" fill="none" stroke="#16836F" />
+  <polygon points="770,450 758.0,444.0 758.0,456.0" fill="#16836F" />
+  <rect x="60" y="565" width="1280" height="95" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="700.0" y="595.4599999999999" fill="#19324B">两次串行大模型调用 → 一次轻量草稿 ＋ 一次两位置验证</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="700.0" y="629.54" fill="#19324B">两个输入位置仍经过完整目标模型；实际加速不保证恰好两倍。</text>
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,675 1340,675" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="704.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>

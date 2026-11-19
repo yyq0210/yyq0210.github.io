@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 1  EAGLE 用预测特征继续预测" xmlns="http://www.w3.org/2000/svg" width="1400" height="800" viewBox="0 0 1400 800" role="img">
+  <title>图 1  EAGLE 用预测特征继续预测</title>
+  <desc>第一步有目标模型真实特征；后续草稿位置还没有目标模型的真实特征。</desc>
+  <rect x="0" y="0" width="1400" height="800" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 1  EAGLE 用预测特征继续预测</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">第一步有目标模型真实特征；后续草稿位置还没有目标模型的真实特征。</text>
+  <rect x="60" y="180" width="430" height="105" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="275.0" y="214.04" fill="#19324B">处理我想去得到</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="275.0" y="250.96" fill="#19324B">真实特征 h</text>
+  <rect x="870" y="180" width="470" height="105" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1105.0" y="214.04" fill="#19324B">目标模型已选中</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1105.0" y="250.96" fill="#19324B">北京</text>
+  <rect x="60" y="400" width="520" height="155" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="320.0" y="440.58" fill="#19324B">草稿第 1 步</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="320.0" y="477.5" fill="#19324B">预测北京位置的 hidden</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="320.0" y="514.4200000000001" fill="#19324B">输出头 → 旅游</text>
+  <rect x="820" y="400" width="520" height="155" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1080.0" y="440.58" fill="#19324B">草稿第 2 步</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1080.0" y="477.5" fill="#19324B">使用自己刚产生的 hidden</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1080.0" y="514.4200000000001" fill="#19324B">输出头 → 句号</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="275,285 275,400" fill="none" stroke="#2773B0" />
+  <polygon points="275,400 281.0,388.0 269.0,388.0" fill="#2773B0" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="1105,285 1105,330 420,330 420,400" fill="none" stroke="#2773B0" />
+  <polygon points="420,400 426.0,388.0 414.0,388.0" fill="#2773B0" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="580,475 820,475" fill="none" stroke="#16836F" />
+  <polygon points="820,475 808.0,469.0 808.0,481.0" fill="#16836F" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="middle" x="700.0" y="394.38" fill="#16836F">预测 hidden</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="middle" x="700.0" y="425.62" fill="#16836F">＋ 旅游词向量</text>
+  <rect x="60" y="625" width="1280" height="100" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="700.0" y="657.25" fill="#19324B">两个草稿方框是同一小模型的两次调用。</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="700.0" y="692.75" fill="#19324B">先连续提出候选，再由目标模型批量验证；草稿 hidden 不是目标缓存。</text>
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,735 1340,735" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="764.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>

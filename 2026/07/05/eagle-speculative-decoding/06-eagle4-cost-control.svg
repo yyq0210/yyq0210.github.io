@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 6  EAGLE-4 将执行成本纳入候选决策" xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img">
+  <title>图 6  EAGLE-4 将执行成本纳入候选决策</title>
+  <desc>问题从“还可能猜对多少”扩展为“多猜和多验证是否值得花这些时间”。</desc>
+  <rect x="0" y="0" width="1400" height="850" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 6  EAGLE-4 将执行成本纳入候选决策</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">问题从“还可能猜对多少”扩展为“多猜和多验证是否值得花这些时间”。</text>
+  <rect x="60" y="190" width="540" height="125" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="330.0" y="234.04" fill="#19324B">候选置信度与路径收益</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="330.0" y="270.96" fill="#19324B">继续扩展可能多推进多少</text>
+  <rect x="800" y="190" width="540" height="125" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1070.0" y="234.04" fill="#19324B">GPU 实测成本与当前负载</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1070.0" y="270.96" fill="#19324B">继续草稿和验证要花多久</text>
+  <rect x="450" y="415" width="500" height="115" rx="14" fill="#F2ECF8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="700.0" y="454.03999999999996" fill="#19324B">收益与成本比较</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="700.0" y="490.96" fill="#19324B">本轮是否继续扩展</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="330,315 330,365 580,365 580,415" fill="none" stroke="#16836F" />
+  <polygon points="580,415 586.0,403.0 574.0,403.0" fill="#16836F" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="1070,315 1070,365 820,365 820,415" fill="none" stroke="#2773B0" />
+  <polygon points="820,415 826.0,403.0 814.0,403.0" fill="#2773B0" />
+  <rect x="60" y="645" width="540" height="105" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="330.0" y="679.0400000000001" fill="#19324B">划算：继续扩展候选</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="330.0" y="715.96" fill="#19324B">随后再次评估</text>
+  <rect x="800" y="645" width="540" height="105" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1070.0" y="679.0400000000001" fill="#19324B">不划算：停止扩展</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1070.0" y="715.96" fill="#19324B">选择节点交给目标验证</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="580,530 580,580 330,580 330,645" fill="none" stroke="#16836F" />
+  <polygon points="330,645 336.0,633.0 324.0,633.0" fill="#16836F" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="820,530 820,580 1070,580 1070,645" fill="none" stroke="#2773B0" />
+  <polygon points="1070,645 1076.0,633.0 1064.0,633.0" fill="#2773B0" />
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,785 1340,785" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="814.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>

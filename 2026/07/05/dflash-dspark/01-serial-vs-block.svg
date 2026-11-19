@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 1  从逐步草稿转向整块草稿" xmlns="http://www.w3.org/2000/svg" width="1400" height="730" viewBox="0 0 1400 730" role="img">
+  <title>图 1  从逐步草稿转向整块草稿</title>
+  <desc>示例起点：北京已确定。比较的是执行依赖，不是不同方法的实测耗时。</desc>
+  <rect x="0" y="0" width="1400" height="730" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 1  从逐步草稿转向整块草稿</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">示例起点：北京已确定。比较的是执行依赖，不是不同方法的实测耗时。</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="28" dominant-baseline="central" text-anchor="middle" x="150.0" y="232.5" fill="#16836F">EAGLE</text>
+  <rect x="300" y="190" width="280" height="105" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="440.0" y="224.04" fill="#19324B">草稿前向 1</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="440.0" y="260.96" fill="#19324B">旅游</text>
+  <rect x="680" y="190" width="280" height="105" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="820.0" y="224.04" fill="#19324B">草稿前向 2</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="820.0" y="260.96" fill="#19324B">两天</text>
+  <rect x="1060" y="190" width="280" height="105" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1200.0" y="224.04" fill="#19324B">草稿前向 3</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1200.0" y="260.96" fill="#19324B">句号</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="580,242 680,242" fill="none" stroke="#16836F" />
+  <polygon points="680,242 668.0,236.0 668.0,248.0" fill="#16836F" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="960,242 1060,242" fill="none" stroke="#16836F" />
+  <polygon points="1060,242 1048.0,236.0 1048.0,248.0" fill="#16836F" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="28" dominant-baseline="central" text-anchor="middle" x="150.0" y="457.5" fill="#16836F">DFlash</text>
+  <rect x="300" y="405" width="560" height="120" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="580.0" y="446.53999999999996" fill="#19324B">北京 ＋ 三个 mask</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="580.0" y="483.46" fill="#19324B">一次完整块级草稿前向</text>
+  <rect x="980" y="405" width="360" height="120" rx="14" fill="#FFF2DF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1160.0" y="446.53999999999996" fill="#19324B">三个位置的候选</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1160.0" y="483.46" fill="#19324B">旅游 ｜ 两天 ｜ 。</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="860,465 980,465" fill="none" stroke="#16836F" />
+  <polygon points="980,465 968.0,459.0 968.0,471.0" fill="#16836F" />
+  <rect x="60" y="590" width="1280" height="65" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="700.0" y="622.5" fill="#19324B">两种草稿最终都要交给目标模型验证；并行生成候选不等于候选已经正确。</text>
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,665 1340,665" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="694.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>

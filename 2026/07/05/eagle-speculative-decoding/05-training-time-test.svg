@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 5  训练时就练习接着自己的输出往下推演" xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" role="img">
+  <title>图 5  训练时就练习接着自己的输出往下推演</title>
+  <desc>Training Time Test 发生在草稿训练中，不是在用户请求到来后更新权重。</desc>
+  <rect x="0" y="0" width="1400" height="720" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 5  训练时就练习接着自己的输出往下推演</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">Training Time Test 发生在草稿训练中，不是在用户请求到来后更新权重。</text>
+  <rect x="60" y="220" width="360" height="145" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="240.0" y="274.03999999999996" fill="#19324B">起步输入</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="240.0" y="310.96" fill="#19324B">目标模型提供的真实特征</text>
+  <rect x="520" y="220" width="360" height="145" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="700.0" y="274.03999999999996" fill="#19324B">草稿第 1 步</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="700.0" y="310.96" fill="#19324B">产生自己的内部表示</text>
+  <rect x="980" y="220" width="360" height="145" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1160.0" y="274.03999999999996" fill="#19324B">草稿第 2 步</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1160.0" y="310.96" fill="#19324B">使用自己的上一轮表示</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="420,292 520,292" fill="none" stroke="#2773B0" />
+  <polygon points="520,292 508.0,286.0 508.0,298.0" fill="#2773B0" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="880,292 980,292" fill="none" stroke="#16836F" />
+  <polygon points="980,292 968.0,286.0 968.0,298.0" fill="#16836F" />
+  <rect x="300" y="470" width="800" height="115" rx="14" fill="#F2ECF8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="700.0" y="509.03999999999996" fill="#19324B">预测后续 token，并在这些模拟步骤上训练</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="700.0" y="545.96" fill="#19324B">让模型适应真实特征与自身输出两种来源</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="700,365 700,470" fill="none" stroke="#8056A3" />
+  <polygon points="700,470 706.0,458.0 694.0,458.0" fill="#8056A3" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="1160,365 1160,425 1000,425 1000,470" fill="none" stroke="#8056A3" />
+  <polygon points="1000,470 1006.0,458.0 994.0,458.0" fill="#8056A3" />
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,655 1340,655" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="684.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>

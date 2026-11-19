@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 3  树验证不能让不同分支互相读取" xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920" role="img">
+  <title>图 3  树验证不能让不同分支互相读取</title>
+  <desc>左边是候选路径；右边是可见性。公共历史前缀对所有节点可见，表中省略。</desc>
+  <rect x="0" y="0" width="1400" height="920" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 3  树验证不能让不同分支互相读取</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">左边是候选路径；右边是可见性。公共历史前缀对所有节点可见，表中省略。</text>
+  <rect x="220" y="210" width="190" height="75" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="315.0" y="247.5" fill="#19324B">北京</text>
+  <rect x="60" y="365" width="210" height="75" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="165.0" y="402.5" fill="#19324B">旅游</text>
+  <rect x="400" y="365" width="210" height="75" rx="14" fill="#FFF2DF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="505.0" y="402.5" fill="#19324B">工作</text>
+  <rect x="60" y="530" width="210" height="75" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="165.0" y="567.5" fill="#19324B">句号 A</text>
+  <rect x="400" y="530" width="210" height="75" rx="14" fill="#FFF2DF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="505.0" y="567.5" fill="#19324B">句号 B</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="315,285 165,365" fill="none" stroke="#16836F" />
+  <polygon points="165,365 178.41176470588235,364.64705882352945 172.76470588235296,354.05882352941177" fill="#16836F" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="315,285 505,365" fill="none" stroke="#B87523" />
+  <polygon points="505,365 496.268717498692,354.81350374847403 491.6120334979944,365.87312825013083" fill="#B87523" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="165,440 165,530" fill="none" stroke="#16836F" />
+  <polygon points="165,530 171.0,518.0 159.0,518.0" fill="#16836F" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="505,440 505,530" fill="none" stroke="#B87523" />
+  <polygon points="505,530 511.0,518.0 499.0,518.0" fill="#B87523" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="1040.0" y="202.5" fill="#2773B0">列：可读取的 K/V 节点</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" dominant-baseline="central" text-anchor="middle" x="860.0" y="267.5" fill="#607185">北京</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" dominant-baseline="central" text-anchor="middle" x="960.0" y="267.5" fill="#607185">旅游</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" dominant-baseline="central" text-anchor="middle" x="1060.0" y="267.5" fill="#607185">句号A</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" dominant-baseline="central" text-anchor="middle" x="1160.0" y="267.5" fill="#607185">工作</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="21" dominant-baseline="central" text-anchor="middle" x="1260.0" y="267.5" fill="#607185">句号B</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="middle" x="725.0" y="342.5" fill="#19324B">北京</text>
+  <rect x="810" y="300" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="857.0" y="339.5" fill="#16836F">可</text>
+  <rect x="910" y="300" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="957.0" y="339.5" fill="#607185">—</text>
+  <rect x="1010" y="300" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1057.0" y="339.5" fill="#607185">—</text>
+  <rect x="1110" y="300" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1157.0" y="339.5" fill="#607185">—</text>
+  <rect x="1210" y="300" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1257.0" y="339.5" fill="#607185">—</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="middle" x="725.0" y="427.5" fill="#19324B">旅游</text>
+  <rect x="810" y="385" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="857.0" y="424.5" fill="#16836F">可</text>
+  <rect x="910" y="385" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="957.0" y="424.5" fill="#16836F">可</text>
+  <rect x="1010" y="385" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1057.0" y="424.5" fill="#607185">—</text>
+  <rect x="1110" y="385" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1157.0" y="424.5" fill="#607185">—</text>
+  <rect x="1210" y="385" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1257.0" y="424.5" fill="#607185">—</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="middle" x="725.0" y="512.5" fill="#19324B">句号A</text>
+  <rect x="810" y="470" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="857.0" y="509.5" fill="#16836F">可</text>
+  <rect x="910" y="470" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="957.0" y="509.5" fill="#16836F">可</text>
+  <rect x="1010" y="470" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1057.0" y="509.5" fill="#16836F">可</text>
+  <rect x="1110" y="470" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1157.0" y="509.5" fill="#607185">—</text>
+  <rect x="1210" y="470" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1257.0" y="509.5" fill="#607185">—</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="middle" x="725.0" y="597.5" fill="#19324B">工作</text>
+  <rect x="810" y="555" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="857.0" y="594.5" fill="#16836F">可</text>
+  <rect x="910" y="555" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="957.0" y="594.5" fill="#607185">—</text>
+  <rect x="1010" y="555" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1057.0" y="594.5" fill="#607185">—</text>
+  <rect x="1110" y="555" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1157.0" y="594.5" fill="#16836F">可</text>
+  <rect x="1210" y="555" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1257.0" y="594.5" fill="#607185">—</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="middle" x="725.0" y="682.5" fill="#19324B">句号B</text>
+  <rect x="810" y="640" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="857.0" y="679.5" fill="#16836F">可</text>
+  <rect x="910" y="640" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="957.0" y="679.5" fill="#607185">—</text>
+  <rect x="1010" y="640" width="94" height="79" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1057.0" y="679.5" fill="#607185">—</text>
+  <rect x="1110" y="640" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1157.0" y="679.5" fill="#16836F">可</text>
+  <rect x="1210" y="640" width="94" height="79" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1257.0" y="679.5" fill="#16836F">可</text>
+  <rect x="60" y="765" width="1280" height="80" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" dominant-baseline="central" text-anchor="middle" x="700.0" y="788.6700000000001" fill="#19324B">例如句号 A：可看北京、旅游和自身；不能看工作或句号 B。</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" dominant-baseline="central" text-anchor="middle" x="700.0" y="821.33" fill="#19324B">最终只提交接受路径，不能把不同分支的词任意拼接。</text>
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,855 1340,855" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="884.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>

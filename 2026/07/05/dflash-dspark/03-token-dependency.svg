@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 3  内部表示交流不等于知道最终选中的词" xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img">
+  <title>图 3  内部表示交流不等于知道最终选中的词</title>
+  <desc>用 New York / Los Angeles 示意搭配依赖；混搭只是可能的错误，不是必然结果。</desc>
+  <rect x="0" y="0" width="1400" height="850" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 3  内部表示交流不等于知道最终选中的词</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">用 New York / Los Angeles 示意搭配依赖；混搭只是可能的错误，不是必然结果。</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="28" dominant-baseline="central" text-anchor="middle" x="360.0" y="205.0" fill="#B87523">单次并行预测</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="28" dominant-baseline="central" text-anchor="middle" x="1040.0" y="205.0" fill="#16836F">加入实际选词反馈</text>
+  <rect x="60" y="280" width="270" height="110" rx="14" fill="#FFF2DF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="195.0" y="316.53999999999996" fill="#19324B">位置 1</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="195.0" y="353.46" fill="#19324B">New 或 Los</text>
+  <rect x="390" y="280" width="270" height="110" rx="14" fill="#FFF2DF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="525.0" y="317.96000000000004" fill="#19324B">位置 2</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="525.0" y="352.04" fill="#19324B">York 或 Angeles</text>
+  <rect x="180" y="535" width="360" height="115" rx="14" fill="#FBECEF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="360.0" y="574.0400000000001" fill="#19324B">可能组合成</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="360.0" y="610.96" fill="#19324B">New Angeles</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="195,390 195,465 300,465 300,535" fill="none" stroke="#B87523" />
+  <polygon points="300,535 306.0,523.0 294.0,523.0" fill="#B87523" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="525,390 525,465 420,465 420,535" fill="none" stroke="#B87523" />
+  <polygon points="420,535 426.0,523.0 414.0,523.0" fill="#B87523" />
+  <rect x="810" y="270" width="460" height="80" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1040.0" y="310.0" fill="#19324B">先选中 New</text>
+  <rect x="810" y="440" width="460" height="110" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1040.0" y="476.53999999999996" fill="#19324B">把 New 交给轻量模块</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1040.0" y="513.46" fill="#19324B">调整下一位置的词评分</text>
+  <rect x="810" y="640" width="460" height="80" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="26" dominant-baseline="central" text-anchor="middle" x="1040.0" y="680.0" fill="#19324B">再选择 York</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="1040,350 1040,440" fill="none" stroke="#16836F" />
+  <polygon points="1040,440 1046.0,428.0 1034.0,428.0" fill="#16836F" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="1040,550 1040,640" fill="none" stroke="#16836F" />
+  <polygon points="1040,640 1046.0,628.0 1034.0,628.0" fill="#16836F" />
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,785 1340,785" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="814.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>

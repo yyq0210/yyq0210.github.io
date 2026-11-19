@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 1  普通自回归为什么要等待" xmlns="http://www.w3.org/2000/svg" width="1400" height="690" viewBox="0 0 1400 690" role="img">
+  <title>图 1  普通自回归为什么要等待</title>
+  <desc>输入先确定，下一次主模型执行才能开始；旧上下文由缓存复用。</desc>
+  <rect x="0" y="0" width="1400" height="690" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 1  普通自回归为什么要等待</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">输入先确定，下一次主模型执行才能开始；旧上下文由缓存复用。</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="240.0" y="200.0" fill="#2773B0">第 1 次 · Prefill</text>
+  <rect x="60" y="245" width="360" height="170" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="240.0" y="291.66" fill="#19324B">输入：我想去</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="240.0" y="330.0" fill="#19324B">完整主模型</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="240.0" y="368.34000000000003" fill="#19324B">输出：北京</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="700.0" y="200.0" fill="#2773B0">第 2 次 · Decode</text>
+  <rect x="520" y="245" width="360" height="170" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="700.0" y="291.66" fill="#19324B">输入新 token：北京</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="700.0" y="330.0" fill="#19324B">完整主模型</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="700.0" y="368.34000000000003" fill="#19324B">输出：旅游</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="25" dominant-baseline="central" text-anchor="middle" x="1160.0" y="200.0" fill="#2773B0">第 3 次 · Decode</text>
+  <rect x="980" y="245" width="360" height="170" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="1160.0" y="291.66" fill="#19324B">输入新 token：旅游</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="1160.0" y="330.0" fill="#19324B">完整主模型</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="27" dominant-baseline="central" text-anchor="middle" x="1160.0" y="368.34000000000003" fill="#19324B">输出：。</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="420,330 520,330" fill="none" stroke="#2773B0" />
+  <polygon points="520,330 508.0,324.0 508.0,336.0" fill="#2773B0" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="880,330 980,330" fill="none" stroke="#2773B0" />
+  <polygon points="980,330 968.0,324.0 968.0,336.0" fill="#2773B0" />
+  <rect x="60" y="485" width="1280" height="110" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="700.0" y="522.96" fill="#19324B">不知道第二步最终选中了什么，就无法确定第三步的新输入。</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="700.0" y="557.04" fill="#19324B">每个方框都经过完整主模型，并不是只执行一个输出头。</text>
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,625 1340,625" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="654.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>

@@ -599,15 +599,15 @@ mjx-container[display="true"] + br {
 
         <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">14</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">18</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">8</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">9</div>
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">59</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">63</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -639,15 +639,15 @@ mjx-container[display="true"] + br {
 </div>
                 <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">14</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">18</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">8</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">9</div>
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">59</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">63</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -662,6 +662,288 @@ mjx-container[display="true"] + br {
 			<div class="main-content">
 				<div class="home-content-container">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/19/sglang-dual-gpu-attention/">
+                            SGLang 双卡 Attention 图解：一个 token 怎样从 QKV 走到输出
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             SGLang 双卡 Attention 图解：一个 token 怎样从 QKV 走到输出
+假设模型已经读过「我」「喜欢」，这一步要计算「猫」的隐藏状态。两张 GPU 都拿到「猫」的完整输入向量，各自用不同的投影权重计算一组 attention head。下面从 rank 0 的一个头出发，追踪它怎样读历史、生成两个数，又怎样与另一张卡的结果合成一层 Attention 的输出。
+ 1. 两...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Jul 19 2026 20:18:31 GMT+0800">
+                
+                    2026-07-19
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/SGLang/">SGLang</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/SGLang-LLM-Attention/">SGLang, LLM, Attention</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/19/sglang-dual-gpu-attention/">阅读全文<span class="seo-reader-text">SGLang 双卡 Attention 图解：一个 token 怎样从 QKV 走到输出</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/05/dflash-dspark/">
+                            图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度
+EAGLE 沿草稿深度逐步运行小模型；DFlash 尝试一次生成整块候选；DSpark 则在并行骨干之后补上轻量串行选词，并决定哪些候选值得交给大模型验证。
+这条路线不是简单地“后一个全面替代前一个”，而是在三个目标之间寻找更好的平衡：草稿计算便宜、预测准确、验证成本可控。
+全文使用同一个例子：
+123输入：我想去大模型...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Jul 05 2026 12:00:00 GMT+0800">
+                
+                    2026-07-05
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96-%E6%8A%95%E6%9C%BA%E8%A7%A3%E7%A0%81-DFlash-DSpark/">LLM, 推理优化, 投机解码, DFlash, DSpark</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/05/dflash-dspark/">阅读全文<span class="seo-reader-text">图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/05/eagle-speculative-decoding/">
+                            图解 EAGLE 系列 从特征预测到动态草稿与成本控制
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             图解 EAGLE 系列 从特征预测到动态草稿与成本控制
+投机解码由两种不同角色合作：便宜的 Draft 提出候选，昂贵但最终负责的 Target 批量验证候选。EAGLE 系列主要在改进前者，以及候选的组织和执行方式，没有取消后者。
+最容易记住的脉络是：EAGLE-1 借助大模型特征往下猜，EAGLE-2 把候选预算放到更有希望的分支，EAGLE-3 改进输入信息和学习方式，EAGLE-4...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Jul 05 2026 11:00:00 GMT+0800">
+                
+                    2026-07-05
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96-%E6%8A%95%E6%9C%BA%E8%A7%A3%E7%A0%81-EAGLE/">LLM, 推理优化, 投机解码, EAGLE</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/05/eagle-speculative-decoding/">阅读全文<span class="seo-reader-text">图解 EAGLE 系列 从特征预测到动态草稿与成本控制</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/05/mtp-speculative-decoding/">
+                            图解 MTP 从多词预测到投机解码
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             图解 MTP 从多词预测到投机解码
+大模型生成文本时，通常一次只确定一个 token。MTP，也就是 Multi-Token Prediction，希望模型具备预测更远位置的能力；把这种能力用于投机解码，就可以先便宜地提出后续候选，再由大模型批量验证。
+最重要的一句话是：主模型先确定下一个词；MTP 利用主模型已经算好的内部信息，再猜一个词；主模型随后把多个已知输入一起处理，检查猜测是否正...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Jul 05 2026 10:00:00 GMT+0800">
+                
+                    2026-07-05
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96-%E6%8A%95%E6%9C%BA%E8%A7%A3%E7%A0%81-MTP/">LLM, 推理优化, 投机解码, MTP</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/05/mtp-speculative-decoding/">阅读全文<span class="seo-reader-text">图解 MTP 从多词预测到投机解码</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
         
             <li class="home-article-item">
 
@@ -1083,294 +1365,11 @@ matmul_v2 已经使用 128B TMA 切片与 swizzle，但仍然先等搬运、再�
                 </div>
             </li>
         
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/06/27/blackwell-matmul-v1/">
-                            Blackwell GEMM 入门：图解 matmul_v1 的 SMEM、TMEM 与执行流程
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             Blackwell GEMM 入门：图解 matmul_v1 的 SMEM、TMEM 与执行流程
-
-源码作者：gau-nernst。本文依据固定提交 afcb20b1bd89065c31a1575c276aba686fc4dfce 整理，包含独立绘制的图解、地址推导与练习。
-
-本文使用常见的 Markdown 标题、表格、代码块和 PNG 图片，不依赖 Mermaid 或数学公式插件。代码...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sat Jun 27 2026 21:56:47 GMT+0800">
-                
-                    2026-06-27
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-blackwell-gemm-cutlass/">cuda, blackwell, gemm, cutlass</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/06/27/blackwell-matmul-v1/">阅读全文<span class="seo-reader-text">Blackwell GEMM 入门：图解 matmul_v1 的 SMEM、TMEM 与执行流程</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/06/26/blackwell-matmul-v0/">
-                            Blackwell Matmul V0 完整图解：线程分工、Swizzle、寄存器分片与三级流水线
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             Blackwell Matmul V0 完整图解：线程分工、Swizzle、寄存器分片与三级流水线
-读 Tensor Core GEMM 时，难点往往不是矩阵乘法本身，而是同一个元素不断变化的“位置”：它在全局内存里由哪个线程搬运，进入共享内存后如何重排，最终又落在哪个 lane 的寄存器里？异步复制还没结束时，计算线程又该等谁？
-本文沿着 matmul_v0.cu 的执行过程，把这些问题...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Fri Jun 26 2026 12:00:00 GMT+0800">
-                
-                    2026-06-26
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-blackwell-gemm-cutlass/">cuda, blackwell, gemm, cutlass</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/06/26/blackwell-matmul-v0/">阅读全文<span class="seo-reader-text">Blackwell Matmul V0 完整图解：线程分工、Swizzle、寄存器分片与三级流水线</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/06/06/HySparse2%E8%A7%A3%E6%9E%90/">
-                            HySparse2：整体架构、KV 生命周期与 PD 分离
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             HySparse2：整体架构、KV 生命周期、Prefill/Decode 与 PD 分离完整解析
-
-整理日期：2026-10-06。本文新建，不覆盖已有文档。配套：HySparse 完整整理。
-完整性说明：已从本任务原始记录找回今天的三轮技术问答。正文按主题详细重组，末尾附录按时间保留三轮完整提问与完整回答，包括第一轮架构图、PD 时序图、数学推导、实验取舍和后两轮全部追问。原文只转换 ...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sat Jun 06 2026 19:35:00 GMT+0800">
-                
-                    2026-06-06
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/06/06/HySparse2%E8%A7%A3%E6%9E%90/">阅读全文<span class="seo-reader-text">HySparse2：整体架构、KV 生命周期与 PD 分离</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/06/06/HySparse%E8%A7%A3%E6%9E%90/">
-                            HySparse：架构原理、推理流水线与有效性依据
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             HySparse：架构原理、推理流水线与有效性依据
-
-整理日期：2026-10-06。范围：今天关于 HySparse、HySparse2 的全部三轮问答中与第一代相关的内容，并补充必要的公式、依赖关系和实验上下文。本文是新建文档，不修改已有 YOCO、DeepSeek 文档。两代名称分别为 HySparse 和 HySparse2，聊天中的 hyspase、hyspase2 均按对应名称...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sat Jun 06 2026 19:20:00 GMT+0800">
-                
-                    2026-06-06
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/06/06/HySparse%E8%A7%A3%E6%9E%90/">阅读全文<span class="seo-reader-text">HySparse：架构原理、推理流水线与有效性依据</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
     </ul>
 
     <div class="home-paginator px-7 py-5">
         <div class="paginator">
-	<span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><a class="page-number" href="/page/3/">3</a><span class="space">&hellip;</span><a class="page-number" href="/page/6/">6</a><a class="extend next" rel="next" href="/page/2/"><i class="fa-regular fa-angle-right"></i></a>
+	<span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><a class="page-number" href="/page/3/">3</a><span class="space">&hellip;</span><a class="page-number" href="/page/7/">7</a><a class="extend next" rel="next" href="/page/2/"><i class="fa-regular fa-angle-right"></i></a>
 </div>
   
     </div>
@@ -1396,7 +1395,7 @@ matmul_v2 已经使用 128B TMA 切片与 swizzle，但仍然先等搬运、再�
                 
                 <p class="post-count space-x-0.5">
                     <span>
-                        共撰写了 59 篇文章
+                        共撰写了 63 篇文章
                     </span>
                     
                 </p>

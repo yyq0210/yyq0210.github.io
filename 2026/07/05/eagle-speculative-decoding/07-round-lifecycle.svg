@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-label="图 7  一轮 EAGLE 的特征与缓存闭环" xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img">
+  <title>图 7  一轮 EAGLE 的特征与缓存闭环</title>
+  <desc>目标验证提供新的真实特征；草稿近似不会无条件进入最终目标缓存。</desc>
+  <rect x="0" y="0" width="1400" height="760" rx="0" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="34" width="8" height="48" rx="2" fill="#16836F" stroke="none" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="36" dominant-baseline="central" text-anchor="start" x="80" y="57.0" fill="#19324B">图 7  一轮 EAGLE 的特征与缓存闭环</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" dominant-baseline="central" text-anchor="start" x="80" y="121.0" fill="#607185">目标验证提供新的真实特征；草稿近似不会无条件进入最终目标缓存。</text>
+  <rect x="60" y="200" width="360" height="125" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="240.0" y="245.46" fill="#19324B">1 真实特征与 anchor</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="240.0" y="279.54" fill="#19324B">来自 Prefill 或上轮 Verify</text>
+  <rect x="520" y="200" width="360" height="125" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="700.0" y="245.46" fill="#19324B">2 小模型连续扩展</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="700.0" y="279.54" fill="#19324B">得到链或树状候选</text>
+  <rect x="980" y="200" width="360" height="125" rx="14" fill="#F2ECF8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="1160.0" y="245.46" fill="#19324B">3 选择验证候选</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="1160.0" y="279.54" fill="#19324B">预算与方法相关</text>
+  <rect x="980" y="440" width="360" height="125" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="1160.0" y="485.46000000000004" fill="#19324B">4 目标模型验证</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="1160.0" y="519.54" fill="#19324B">接受、纠正或给出 bonus</text>
+  <rect x="520" y="440" width="360" height="125" rx="14" fill="#E6F5EF" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="700.0" y="485.46000000000004" fill="#19324B">5 提交接受路径缓存</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="700.0" y="519.54" fill="#19324B">拒绝路径不转正</text>
+  <rect x="60" y="440" width="360" height="125" rx="14" fill="#EAF2FC" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="240.0" y="485.46000000000004" fill="#19324B">6 验证产出真实特征</text>
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="24" dominant-baseline="central" text-anchor="middle" x="240.0" y="519.54" fill="#19324B">作为下一轮起点</text>
+  <polyline stroke-width="3" stroke-linejoin="round" points="420,262 520,262" fill="none" stroke="#607185" />
+  <polygon points="520,262 508.0,256.0 508.0,268.0" fill="#607185" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="880,262 980,262" fill="none" stroke="#607185" />
+  <polygon points="980,262 968.0,256.0 968.0,268.0" fill="#607185" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="1160,325 1160,440" fill="none" stroke="#607185" />
+  <polygon points="1160,440 1166.0,428.0 1154.0,428.0" fill="#607185" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="980,502 880,502" fill="none" stroke="#607185" />
+  <polygon points="880,502 892.0,508.0 892.0,496.0" fill="#607185" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="520,502 420,502" fill="none" stroke="#607185" />
+  <polygon points="420,502 432.0,508.0 432.0,496.0" fill="#607185" />
+  <polyline stroke-width="3" stroke-linejoin="round" points="240,440 240,325" fill="none" stroke="#2773B0" />
+  <polygon points="240,325 234.0,337.0 246.0,337.0" fill="#2773B0" />
+  <rect x="60" y="625" width="1280" height="65" rx="14" fill="#F2F5F8" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="23" dominant-baseline="central" text-anchor="middle" x="700.0" y="657.5" fill="#19324B">刚生成的 bonus token 还要在后续作为输入处理，才会推进它自己的目标 KV / state。</text>
+  <polyline stroke-width="1" stroke-linejoin="round" points="60,695 1340,695" fill="none" stroke="#CBD7E3" />
+  <text font-family="Heiti SC, Heiti TC, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="18" dominant-baseline="central" text-anchor="start" x="60" y="724.0" fill="#607185">教学示意 · 节点、框宽与层数不代表实测性能或固定模型配置</text>
+</svg>
