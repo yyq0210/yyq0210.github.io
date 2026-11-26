@@ -545,7 +545,7 @@ mjx-container[display="true"] + br {
 
         <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">18</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">19</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -553,7 +553,7 @@ mjx-container[display="true"] + br {
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">63</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">71</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -580,12 +580,12 @@ mjx-container[display="true"] + br {
                 <div class="author flex flex-col justify-center my-2.5 mx-0">
     <div class="name">鱿鱼圈</div>
     
-        <div class="label">Lv4</div>
+        <div class="label">Lv5</div>
     
 </div>
                 <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">18</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">19</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -593,7 +593,7 @@ mjx-container[display="true"] + br {
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">63</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">71</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -608,6 +608,600 @@ mjx-container[display="true"] + br {
 			<div class="main-content">
 				<div class="home-content-container">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/05/12/k2_bwd_recurrence_deep_dive/">
+                            k2_bwd_recurrence_deep_dive
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             K2_bwd 反向递推 kernel 逐行精讲（小白可推导版）
+
+对应源码：csrc/smxx/bwd_kernel2.cuh 的 _flash_kda_bwd_recurrence
+目标读者：没接触过自动微分 / CUDA kernel 的人。读完应能自己把每一条梯度公式推一遍，并理解代码为什么这么写。
+约定：d&lt;量&gt; 表示 loss 对该量的梯度。代码里的 exp(x) 实...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Tue May 12 2026 22:30:00 GMT+0800">
+                
+                    2026-05-12
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/05/12/k2_bwd_recurrence_deep_dive/">阅读全文<span class="seo-reader-text">k2_bwd_recurrence_deep_dive</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/05/12/multi_card_cp/">
+                            multi_card_cp
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             FlashKDA 多卡 Context Parallelism (CP) 数学原理详解
+
+本文面向"小白"读者，从最基础的概念讲起，一步步推导多卡 CP 的
+forward 和 backward 数学原理，重点讲清线性分解这个核心。
+每个公式都配文字解释，最后用可手算的数值例子把整条链走一遍。
+阅读顺序建议：§1 直觉 → §2 记号 → §3 forward → §4 backward ...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Tue May 12 2026 22:20:00 GMT+0800">
+                
+                    2026-05-12
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/05/12/multi_card_cp/">阅读全文<span class="seo-reader-text">multi_card_cp</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/03/22/bwd-ncu-and-optimization-playbook/">
+                            bwd-ncu-and-optimization-playbook
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             反向 Kernel A/B 优化通用方法论 —— ncu 指标解析 + 共同优化手段总结
+日期：2026-07-22
+GPU：H20-3e（sm_90a，Hopper）。
+本文是 Kernel A（串行 dstate 反向 scan） 和 Kernel B（并行 per-token 梯度，split 成 4 个小
+kernel） 两条优化战役的横向提炼：把两边反复用到的同一批 ncu 指标...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Mar 22 2026 23:50:00 GMT+0800">
+                
+                    2026-03-22
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/03/22/bwd-ncu-and-optimization-playbook/">阅读全文<span class="seo-reader-text">bwd-ncu-and-optimization-playbook</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/03/21/bwd-kernelA-beginner-guide-full/">
+                            bwd-kernelA-beginner-guide-full
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             反向 A Kernel 优化全解析（小白版，从零讲起）
+日期：2026-07-21
+GPU：H20-3e（sm_90a，Hopper）。
+本文对象 = 反向传播的 Kernel A（串行 dstate 反向扫描），当前冠军源码
+csrc/smxx/bwd_a_dstate_scan_s12.cuh（= 优化日志 docs/20260715-bwd-kernelA-optimization-...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sat Mar 21 2026 23:50:00 GMT+0800">
+                
+                    2026-03-21
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/03/21/bwd-kernelA-beginner-guide-full/">阅读全文<span class="seo-reader-text">bwd-kernelA-beginner-guide-full</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/03/20/bwd-kernelB-beginner-guide-full/">
+                            bwd-kernelB-beginner-guide-full
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             反向 B Kernel 优化全解析（小白版，从零讲起）
+日期：2026-07-20
+GPU：H20-3e（sm_90a，Hopper）。
+本文对象 = 反向传播的 Kernel B（split 成 B1/B2/B3/B0 四个），当前冠军源码
+csrc/smxx/bwd_b_split_fuse_b2_b3_sinfix_a1d.cuh（= 文档 l8 + 两项文档未记录的补充
+sinfi...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Fri Mar 20 2026 23:50:00 GMT+0800">
+                
+                    2026-03-20
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/03/20/bwd-kernelB-beginner-guide-full/">阅读全文<span class="seo-reader-text">bwd-kernelB-beginner-guide-full</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/03/05/DeepSeekV4%E4%B9%8BCSA+HCA/">
+                            DeepSeekV4之CSA+HCA
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             DeepSeek-V4 的 CSA + HCA 详解
+ 说明
+
+本文不基于 DeepSeek-V4 正式论文（作者手上没有该论文）。所有"公式"都是从 sglang 源码的计算语义反推、并逐条标注 文件:行号，可对照代码核验。
+公式用 LaTeX 书写（在支持数学渲染的 Markdown 预览里查看）。
+记号： 点积， 逐元素乘， 对  求和。
+姊妹文档：docs/mla_explaine...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Thu Mar 05 2026 23:50:00 GMT+0800">
+                
+                    2026-03-05
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/03/05/DeepSeekV4%E4%B9%8BCSA+HCA/">阅读全文<span class="seo-reader-text">DeepSeekV4之CSA+HCA</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/02/22/NIKO/">
+                            应无所住，而生其心--CS步枪最长的河NiKo
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             幸有金雨一场，替青春加冕
+🏆Team Falcons · IEM Cologne 2026 Champions
+灭蜂斩龙，问鼎科隆！
+十载饮冰，难凉热血！
+Nikola “NiKo” Kovač，a living legend.
+The Crownless King finally bled his way to the Iron Throne.
+Veni！Vidi！Vici！
+
+201...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Feb 22 2026 03:50:00 GMT+0800">
+                
+                    2026-02-22
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/CS/">CS</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/CS/">CS</a>&nbsp;
+                        </li>
+                    
+                        <li>
+                            | 
+                            <a href="/tags/NiKo/">NiKo</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/02/22/NIKO/">阅读全文<span class="seo-reader-text">应无所住，而生其心--CS步枪最长的河NiKo</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/02/21/FlashKDA%E4%B9%8Bbackward%EF%BC%88K1%EF%BC%89/">
+                            FlashKDA之backward（K1）
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                            前置知识：KDA算法公式、triton、cuda、c++
+ K1_bwd “prepare” kernel 逐行精讲
+
+对应源码：csrc/smxx/bwd_kernel1.cuh 的 _flash_kda_bwd_prepare
+目标读者：没接触过自动微分 / CUDA kernel 的人。读完应能自己推出 L2 归一化反向、数值稳定的 、以及门控的逆向 cumsum，并理解代码为何这样写...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sat Feb 21 2026 23:50:00 GMT+0800">
+                
+                    2026-02-21
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                        <li>
+                            | 
+                            <a href="/tags/KDA/">KDA</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/02/21/FlashKDA%E4%B9%8Bbackward%EF%BC%88K1%EF%BC%89/">阅读全文<span class="seo-reader-text">FlashKDA之backward（K1）</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
         
             <li class="home-article-item">
 
@@ -770,683 +1364,11 @@ Pipe...
                 </div>
             </li>
         
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/02/17/cute(11)tma_copy/">
-                            cute（11）hopper之TMA_copy
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             前置阅读
-
-
-reed博士：(4 封私信 / 2 条消息) cute 之 Hopper TMA - 知乎
-
-
-竹佬：(4 封私信 / 2 条消息) 写给大家看的 CuTe 教程：TMA Copy - 知乎
-
-
- 11 TMA Copy
-
-对应代码：11_tma_copy.cu
-需要 GPU（SM90 / Hopper）。
-
- 核心概念
-TMA（Tensor Memory Accelerat...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Tue Feb 17 2026 12:13:32 GMT+0800">
-                
-                    2026-02-17
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-cutlass-cute/">cuda, cutlass,cute</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/02/17/cute(11)tma_copy/">阅读全文<span class="seo-reader-text">cute（11）hopper之TMA_copy</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/02/17/cute(10)mbarrier/">
-                            cute（10）hopper之mbarrier
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             前置阅读
-
-
-reed博士：(4 封私信 / 2 条消息) cute 之 Hopper MBarrier - 知乎
-
-
-竹佬：(4 封私信 / 2 条消息) 写给大家看的 CuTe 教程：TMA Copy - 知乎
-
-
- 10 MBarrier 基础
-
-对应代码：10_mbarrier.cu
-需要 GPU（SM90 / Hopper）。
-
- 核心概念
-MBarrier（Memory Bar...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Tue Feb 17 2026 02:13:32 GMT+0800">
-                
-                    2026-02-17
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-cutlass-cute/">cuda, cutlass,cute</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/02/17/cute(10)mbarrier/">阅读全文<span class="seo-reader-text">cute（10）hopper之mbarrier</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/02/16/cute(9)multistage_gemm/">
-                            cute（9）multistage_gemm
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             前置阅读
-
-
-官方文档：CuTe — NVIDIA CUTLASS Documentation
-
-
-reed博士：
-
-
-(4 封私信 / 2 条消息) cute 之 GEMM流水线 - 知乎
-
-
-(4 封私信 / 2 条消息) cute 之 高效GEMM实现 - 知乎
-
-
-
-
- 9 多阶段流水线 GEMM
-
-对应代码：09_multistage_gemm.cu
-需要 GPU。
-
- 核心概念...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Mon Feb 16 2026 22:13:32 GMT+0800">
-                
-                    2026-02-16
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-cutlass-cute/">cuda, cutlass,cute</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/02/16/cute(9)multistage_gemm/">阅读全文<span class="seo-reader-text">cute（9）multistage_gemm</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/02/15/cute(8)smem_gemm/">
-                            cute（8）smem_gemm
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             前置阅读
-
-
-官方文档：CuTe — NVIDIA CUTLASS Documentation
-
-
-reed博士：(4 封私信 / 2 条消息) cute 之 Swizzle - 知乎
-
-
- 8 Shared Memory GEMM
-
-对应代码：08_smem_gemm.cu
-需要 GPU。
-
- 核心概念
-在 07 的基础上加入 Shared Memory，实现两级数据搬运：
-
-G2S：G...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sun Feb 15 2026 22:13:32 GMT+0800">
-                
-                    2026-02-15
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-cutlass-cute/">cuda, cutlass,cute</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/02/15/cute(8)smem_gemm/">阅读全文<span class="seo-reader-text">cute（8）smem_gemm</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/02/14/cute(7)simple_gemm/">
-                            cute（7）simple_gemm
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             前置阅读
-
-官方文档：CuTe — NVIDIA CUTLASS Documentation
-reed博士：(4 封私信) cute 之 简单GEMM实现 - 知乎
-
- 7 简单 GEMM（不用 Shared Memory）
-
-对应代码：07_simple_gemm.cu
-需要 GPU。
-
- 核心概念
-用 TiledMMA 实现真正的矩阵乘法：
-
-直接从 global memory 读到寄...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sat Feb 14 2026 22:13:32 GMT+0800">
-                
-                    2026-02-14
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-cutlass-cute/">cuda, cutlass,cute</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/02/14/cute(7)simple_gemm/">阅读全文<span class="seo-reader-text">cute（7）simple_gemm</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/02/13/cute(6)tiled_mma/">
-                            cute（6）tiled_mma
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             前置阅读
-
-
-官方文档：CuTe — NVIDIA CUTLASS Documentation
-
-
-reed博士：(4 封私信 / 16 条消息) cute 之 MMA抽象 - 知乎
-
-
-竹佬：(4 封私信 / 16 条消息) 写给大家看的 CuTe 教程：tiled mma - 知乎
-
-
- 6 TiledMMA
-
-对应代码：06_tiled_mma.cu
-纯 host 代码，不需要 GP...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Fri Feb 13 2026 22:13:32 GMT+0800">
-                
-                    2026-02-13
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-cutlass-cute/">cuda, cutlass,cute</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/02/13/cute(6)tiled_mma/">阅读全文<span class="seo-reader-text">cute（6）tiled_mma</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/02/10/cute(5)tiled_copy/">
-                            cute（5）tiled_copy
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             前置阅读
-
-
-官方文档：CuTe — NVIDIA CUTLASS Documentation
-
-
-reed博士：(4 封私信 / 14 条消息) cute 之 Copy抽象 - 知乎
-
-
-竹佬：(4 封私信 / 16 条消息) 写给大家看的 CuTe 教程：tiled copy - 知乎
-
-
- 5 Tiled Copy
-
-对应代码：05_tiled_copy.cu
-需要 GPU。
-
- 核...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Tue Feb 10 2026 22:13:32 GMT+0800">
-                
-                    2026-02-10
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-cutlass-cute/">cuda, cutlass,cute</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/02/10/cute(5)tiled_copy/">阅读全文<span class="seo-reader-text">cute（5）tiled_copy</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/02/09/cute(4)%E7%AC%AC%E4%B8%80%E4%B8%AAKernel/">
-                            cute（4）第一个Kernel
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             第 4 课：第一个 GPU Kernel
-
-对应代码：04_first_kernel.cu
-需要 GPU。
-
- 核心概念
-在 GPU kernel 中使用 CuTe Tensor：
-
-make_gmem_ptr 包装全局内存指针
-local_tile 按 block 切分工作
-每个线程用一维 index 访问 tile 中的元素
-
-
- 代码解析
- Kernel 1：向量加法 C = A +...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Mon Feb 09 2026 22:13:32 GMT+0800">
-                
-                    2026-02-09
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-cutlass-cute/">cuda, cutlass,cute</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/02/09/cute(4)%E7%AC%AC%E4%B8%80%E4%B8%AAKernel/">阅读全文<span class="seo-reader-text">cute（4）第一个Kernel</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
     </ul>
 
     <div class="home-paginator px-7 py-5">
         <div class="paginator">
-	<a class="extend prev" rel="prev" href="/page/3/"><i class="fa-regular fa-angle-left"></i></a><a class="page-number" href="/">1</a><a class="page-number" href="/page/2/">2</a><a class="page-number" href="/page/3/">3</a><span class="page-number current">4</span><a class="page-number" href="/page/5/">5</a><a class="page-number" href="/page/6/">6</a><a class="page-number" href="/page/7/">7</a><a class="extend next" rel="next" href="/page/5/"><i class="fa-regular fa-angle-right"></i></a>
+	<a class="extend prev" rel="prev" href="/page/3/"><i class="fa-regular fa-angle-left"></i></a><a class="page-number" href="/">1</a><a class="page-number" href="/page/2/">2</a><a class="page-number" href="/page/3/">3</a><span class="page-number current">4</span><a class="page-number" href="/page/5/">5</a><a class="page-number" href="/page/6/">6</a><span class="space">&hellip;</span><a class="page-number" href="/page/8/">8</a><a class="extend next" rel="next" href="/page/5/"><i class="fa-regular fa-angle-right"></i></a>
 </div>
   
     </div>
@@ -1472,7 +1394,7 @@ local_tile 按 block 切分工作
                 
                 <p class="post-count space-x-0.5">
                     <span>
-                        共撰写了 63 篇文章
+                        共撰写了 71 篇文章
                     </span>
                     
                 </p>

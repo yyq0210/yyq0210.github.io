@@ -599,7 +599,7 @@ mjx-container[display="true"] + br {
 
         <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">18</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">19</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -607,7 +607,7 @@ mjx-container[display="true"] + br {
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">63</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">71</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -634,12 +634,12 @@ mjx-container[display="true"] + br {
                 <div class="author flex flex-col justify-center my-2.5 mx-0">
     <div class="name">鱿鱼圈</div>
     
-        <div class="label">Lv4</div>
+        <div class="label">Lv5</div>
     
 </div>
                 <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">18</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">19</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -647,7 +647,7 @@ mjx-container[display="true"] + br {
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">63</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">71</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -662,6 +662,516 @@ mjx-container[display="true"] + br {
 			<div class="main-content">
 				<div class="home-content-container">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/26/tokenspeed-08-attention-optimization/">
+                            第八章 Attention 并行优化
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             第八章 Attention 并行优化
+第七章从 AllGather、AllToAll 讲到 MoE 的 SP；这一章继续追踪 MoE 输出如何进入 Attention、哪些通信可以移动、长短请求怎样重新分工、KV 分片后怎样正确恢复答案。每次改变布局，都同时检查三件事：每卡有哪些 token、每个 token 有多少特征、权重放在哪里。
+按“最新 V4 系列”的要求，本章固定采用 Deep...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Jul 26 2026 10:00:00 GMT+0800">
+                
+                    2026-07-26
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/26/tokenspeed-08-attention-optimization/">阅读全文<span class="seo-reader-text">第八章 Attention 并行优化</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/25/tokenspeed-07-moe-parallel/">
+                            第七课 MoE 并行与通信
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             第七课 MoE 并行与通信
+按三个版本依次理解：先用 AllGather 分发全部 token，再改为 AllToAll 按专家目的地发送，最后用 SP 减少 TP 组内的重复 token 激活与计算。 AllToAll 改的是专家之间怎样收发，SP 改的是层间怎样保存和处理 token；这是便于学习的顺序，两种选择可以独立组合。
+返回教程入口 · 前置知识：线性层的 Row 与 Colu...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sat Jul 25 2026 10:00:00 GMT+0800">
+                
+                    2026-07-25
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/25/tokenspeed-07-moe-parallel/">阅读全文<span class="seo-reader-text">第七课 MoE 并行与通信</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/24/tokenspeed-06-attention-softmax/">
+                            第六课 Attention 如何切分 Q K V 与合并 Softmax
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             第六课 Attention 如何切分 Q K V 与合并 Softmax
+是否需要跨卡合并 softmax，取决于同一个 query、同一个 head 的 key 集合有没有被切开。 普通按 head 的 TP 各自完成完整 softmax；若历史 K/V 分布在多张卡，每张卡只算部分 key，就需要恢复全局归一化。
+本课先讲标准 softmax attention，再对应本地 Token...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Fri Jul 24 2026 10:00:00 GMT+0800">
+                
+                    2026-07-24
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/24/tokenspeed-06-attention-softmax/">阅读全文<span class="seo-reader-text">第六课 Attention 如何切分 Q K V 与合并 Softmax</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/23/tokenspeed-05-tp-dp-pp-ep/">
+                            第五课 TP DP PP EP 分别把什么分给 GPU
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             第五课 TP DP PP EP 分别把什么分给 GPU
+先记住四个分工对象：TP 分同一层的张量，DP 分不同请求，PP 分不同层，EP 分不同专家。 它们描述逻辑分工，不直接规定单机或多机。
+这份讲解对应本地 TokenSpeed 提交 8289d0f4a9e122cec9ad7bc7bbb843fd9ade1613。完整模型的 DP、PP、EP 服务尚未实测；后面的 8-rank 表来...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Thu Jul 23 2026 10:00:00 GMT+0800">
+                
+                    2026-07-23
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/23/tokenspeed-05-tp-dp-pp-ep/">阅读全文<span class="seo-reader-text">第五课 TP DP PP EP 分别把什么分给 GPU</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/22/tokenspeed-04-row-column-tp/">
+                            第四课 从源码理解 Column Parallel 和 Row Parallel
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             第四课 从源码理解 Column Parallel 和 Row Parallel
+TP 把同一层的计算分给多张卡。Column parallel 和 row parallel 是线性层实现 TP 的两种切分方式。 本课先弄清输入、输出和权重的形状，再读 TokenSpeed 的类，最后对照双卡实测结果。
+源码版本固定为 8289d0f4a9e122cec9ad7bc7bbb843fd9ad...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Wed Jul 22 2026 10:00:00 GMT+0800">
+                
+                    2026-07-22
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/22/tokenspeed-04-row-column-tp/">阅读全文<span class="seo-reader-text">第四课 从源码理解 Column Parallel 和 Row Parallel</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/21/tokenspeed-03-single-multi-node/">
+                            第三课 从单机双卡到两机双卡
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             第三课 从单机双卡到两机双卡
+前两课已经在一台机器的两张 GPU 上验证了通信。本课解释把两个进程放到不同机器后，有哪些变化，并提供启动模板。当前没有第二个节点参与测试，因此本课没有跨机器的实测输出。
+返回教程入口。
+ 1 先分清三个层次
+
+
+
+层次
+例子
+负责什么
+
+
+
+
+模型如何分工
+张量并行、流水线并行、专家并行
+决定哪张卡计算什么、需要交换什么
+
+
+通信操作与实现
+AllReduc...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Tue Jul 21 2026 10:00:00 GMT+0800">
+                
+                    2026-07-21
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/21/tokenspeed-03-single-multi-node/">阅读全文<span class="seo-reader-text">第三课 从单机双卡到两机双卡</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/20/tokenspeed-02-collectives/">
+                            第二课 用真实输出区分四种通信操作
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             第二课 用真实输出区分四种通信操作
+上一课的 AllReduce 把多个部分结果相加，并把完整结果交给每个参与者。本课再看三种操作：AllGather、ReduceScatter、AllToAll。关键是看清楚输出的每个数字来自哪里。
+代码：02_collectives.py。完整日志：02_tokenspeed.log。返回教程入口。
+ 1 运行命令与完整数值输出
+12cd /home/...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Mon Jul 20 2026 10:00:00 GMT+0800">
+                
+                    2026-07-20
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/20/tokenspeed-02-collectives/">阅读全文<span class="seo-reader-text">第二课 用真实输出区分四种通信操作</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
         
             <li class="home-article-item">
 
@@ -742,6 +1252,81 @@ mjx-container[display="true"] + br {
                 
                 <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
                     <h3 class="home-article-title">
+                        <a href="/2026/07/19/tokenspeed-01-allreduce/">
+                            第一课 为什么大模型需要 AllReduce
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             第一课 为什么大模型需要 AllReduce
+本课回答一个问题：一个线性层被拆给两张 GPU 后，为什么每张卡算完自己的部分，还没有得到完整答案？
+代码：01_allreduce.py。实测日志：01_tokenspeed.log。返回教程入口。
+ 1 从一个可以手算的线性层开始
+大模型里有很多线性层。先省略偏置，把一层写成：
+
+
+ 是输入数字组成的向量， 是模型权重矩阵， 是输出。我们选...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Jul 19 2026 10:00:00 GMT+0800">
+                
+                    2026-07-19
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/19/tokenspeed-01-allreduce/">阅读全文<span class="seo-reader-text">第一课 为什么大模型需要 AllReduce</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
                         <a href="/2026/07/05/dflash-dspark/">
                             图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度
                         </a>
@@ -805,571 +1390,11 @@ EAGLE 沿草稿深度逐步运行小模型；DFlash 尝试一次生成整块候�
                 </div>
             </li>
         
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/05/eagle-speculative-decoding/">
-                            图解 EAGLE 系列 从特征预测到动态草稿与成本控制
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             图解 EAGLE 系列 从特征预测到动态草稿与成本控制
-投机解码由两种不同角色合作：便宜的 Draft 提出候选，昂贵但最终负责的 Target 批量验证候选。EAGLE 系列主要在改进前者，以及候选的组织和执行方式，没有取消后者。
-最容易记住的脉络是：EAGLE-1 借助大模型特征往下猜，EAGLE-2 把候选预算放到更有希望的分支，EAGLE-3 改进输入信息和学习方式，EAGLE-4...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sun Jul 05 2026 11:00:00 GMT+0800">
-                
-                    2026-07-05
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96-%E6%8A%95%E6%9C%BA%E8%A7%A3%E7%A0%81-EAGLE/">LLM, 推理优化, 投机解码, EAGLE</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/05/eagle-speculative-decoding/">阅读全文<span class="seo-reader-text">图解 EAGLE 系列 从特征预测到动态草稿与成本控制</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/05/mtp-speculative-decoding/">
-                            图解 MTP 从多词预测到投机解码
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             图解 MTP 从多词预测到投机解码
-大模型生成文本时，通常一次只确定一个 token。MTP，也就是 Multi-Token Prediction，希望模型具备预测更远位置的能力；把这种能力用于投机解码，就可以先便宜地提出后续候选，再由大模型批量验证。
-最重要的一句话是：主模型先确定下一个词；MTP 利用主模型已经算好的内部信息，再猜一个词；主模型随后把多个已知输入一起处理，检查猜测是否正...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sun Jul 05 2026 10:00:00 GMT+0800">
-                
-                    2026-07-05
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96-%E6%8A%95%E6%9C%BA%E8%A7%A3%E7%A0%81-MTP/">LLM, 推理优化, 投机解码, MTP</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/05/mtp-speculative-decoding/">阅读全文<span class="seo-reader-text">图解 MTP 从多词预测到投机解码</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/03/cuda-execution-config/">
-                            CUDA 执行配置优化图解
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             CUDA 执行配置优化图解
-从 occupancy、寄存器依赖到 block、流水线、stream 与 context
-第十章讨论数据怎么搬、怎么复用；第十一章讨论：把多少工作放到 GPU 上，怎样让这些工作在等待与计算之间衔接起来。
-本文按 NVIDIA《CUDA C++ Best Practices Guide》第十一章的 11.1～11.6 组织，用自行设计的算例、图示和代码解释调参...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Fri Jul 03 2026 21:20:13 GMT+0800">
-                
-                    2026-07-03
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-optimization/">cuda, optimization</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/03/cuda-execution-config/">阅读全文<span class="seo-reader-text">CUDA 执行配置优化图解</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/03/cuda-memory-optimization/">
-                            CUDA 内存优化图解
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             CUDA 内存优化图解
-从 CPU 与 GPU 之间的数据传输，到 GPU 内部的访存布局、缓存复用和分配策略。
-本文按 NVIDIA《CUDA C++ Best Practices Guide》第十章的 10.1～10.4 组织，并结合 GEMM、TMA 和 Blackwell 的学习场景展开。核心目标是让读者能从代码推导出：数据在哪里、谁访问它、访问哪些地址、什么时候可以复用，以及为什...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Fri Jul 03 2026 21:18:21 GMT+0800">
-                
-                    2026-07-03
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-optimization/">cuda, optimization</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/03/cuda-memory-optimization/">阅读全文<span class="seo-reader-text">CUDA 内存优化图解</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/06/30/cute-cutlass-blackwell/">
-                            CuTe / CUTLASS Blackwell 图解：从 Layout 到 get_slice、partition 与 fragment
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             CuTe / CUTLASS Blackwell 图解：从 Layout 到 get_slice、partition 与 fragment
-读 CuTe，先分清三个问题： 这是什么元素？它存在什么位置？谁用什么指令访问它？ 大部分看起来复杂的封装，都在把其中一种坐标换成另一种坐标。
-UMMA 是 CUTLASS 中对 Blackwell tcgen05.mma 的称呼。本文围绕数据中心 B...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Tue Jun 30 2026 21:42:32 GMT+0800">
-                
-                    2026-06-30
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-cute-cutlass-blackwell/">cuda, cute, cutlass, blackwell</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/06/30/cute-cutlass-blackwell/">阅读全文<span class="seo-reader-text">CuTe / CUTLASS Blackwell 图解：从 Layout 到 get_slice、partition 与 fragment</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/06/29/blackwell-matmul-v4/">
-                            Blackwell GEMM V4 图解：把搬运与计算拆成两个循环，读懂 7-stage 流水线和 15 个 barrier
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             Blackwell GEMM V4 图解：把搬运与计算拆成两个循环，读懂 7-stage 流水线和 15 个 barrier
-V3 已经可以让下一块数据的 TMA 搬运与当前 MMA 计算重叠。V4 再进一步：用两个 warp 分别控制搬运与计算，让两个循环独立推进；只在数据没准备好、旧缓冲不能覆盖、最终结果尚未完成时等待。
-理解 V4 最容易混淆的地方，不是矩阵乘公式，而是“发起”和“完...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Mon Jun 29 2026 22:08:44 GMT+0800">
-                
-                    2026-06-29
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-blackwell-gemm-cutlass/">cuda, blackwell, gemm, cutlass</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/06/29/blackwell-matmul-v4/">阅读全文<span class="seo-reader-text">Blackwell GEMM V4 图解：把搬运与计算拆成两个循环，读懂 7-stage 流水线和 15 个 barrier</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/06/28/blackwell-matmul-v3/">
-                            Blackwell GEMM 流水线入门：图解 matmul_v3 的双缓冲、barrier 与 phase
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             Blackwell GEMM 流水线入门：图解 matmul_v3 的双缓冲、barrier 与 phase
-matmul_v2 已经使用 128B TMA 切片与 swizzle，但仍然先等搬运、再等计算。matmul_v3 的下一步是：保留两份 SMEM 输入缓冲，提前搬运下一块 K 数据，让 TMA 与当前 MMA 有机会重叠执行。
-本文沿着实际源码解释从 host 初始化、预取、主...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sun Jun 28 2026 21:28:00 GMT+0800">
-                
-                    2026-06-28
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-blackwell-gemm-cutlass/">cuda, blackwell, gemm, cutlass</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/06/28/blackwell-matmul-v3/">阅读全文<span class="seo-reader-text">Blackwell GEMM 流水线入门：图解 matmul_v3 的双缓冲、barrier 与 phase</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/06/28/blackwell-matmul-v2/">
-                            从 16B 到 128B：图解 Blackwell TMA Swizzle 与 matmul_v2
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             从 16B 到 128B：图解 Blackwell TMA Swizzle 与 matmul_v2
-在 Blackwell GEMM 中，TMA 负责把 A/B 从显存搬入 shared memory（SMEM），tcgen05.mma 读取 SMEM 并将结果累加到 tensor memory（TMEM）。本文围绕 gau-nernst 的 128-byte global load an...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sun Jun 28 2026 21:27:12 GMT+0800">
-                
-                    2026-06-28
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-blackwell-gemm-cutlass/">cuda, blackwell, gemm, cutlass</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/06/28/blackwell-matmul-v2/">阅读全文<span class="seo-reader-text">从 16B 到 128B：图解 Blackwell TMA Swizzle 与 matmul_v2</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
     </ul>
 
     <div class="home-paginator px-7 py-5">
         <div class="paginator">
-	<span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><a class="page-number" href="/page/3/">3</a><span class="space">&hellip;</span><a class="page-number" href="/page/7/">7</a><a class="extend next" rel="next" href="/page/2/"><i class="fa-regular fa-angle-right"></i></a>
+	<span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><a class="page-number" href="/page/3/">3</a><span class="space">&hellip;</span><a class="page-number" href="/page/8/">8</a><a class="extend next" rel="next" href="/page/2/"><i class="fa-regular fa-angle-right"></i></a>
 </div>
   
     </div>
@@ -1395,7 +1420,7 @@ matmul_v2 已经使用 128B TMA 切片与 swizzle，但仍然先等搬运、再�
                 
                 <p class="post-count space-x-0.5">
                     <span>
-                        共撰写了 63 篇文章
+                        共撰写了 71 篇文章
                     </span>
                     
                 </p>
