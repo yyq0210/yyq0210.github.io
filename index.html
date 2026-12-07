@@ -599,7 +599,7 @@ mjx-container[display="true"] + br {
 
         <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">19</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">20</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -607,7 +607,7 @@ mjx-container[display="true"] + br {
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">71</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">72</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -639,7 +639,7 @@ mjx-container[display="true"] + br {
 </div>
                 <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">19</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">20</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -647,7 +647,7 @@ mjx-container[display="true"] + br {
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">71</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">72</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -662,6 +662,75 @@ mjx-container[display="true"] + br {
 			<div class="main-content">
 				<div class="home-content-container">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/12/07/minimax-m4-msa2/">
+                            读懂 MiniMax-M4 的 MSA2：从 4,096 个 token 的选块矩阵，到提前两层的 KV 预取
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             读懂 MiniMax-M4 的 MSA2：从 4,096 个 token 的选块矩阵，到提前两层的 KV 预取
+读 MiniMax-M4 架构图时，先找 Figure 3 右侧紫色的 Indexer，再顺着 Top-k 箭头走到中间的 Sparse Attention。这根箭头传的是一串整数。比如整数 80 表示「把第 80 块的主 KV 交给我」。Indexer 的工作到选出块号为止。块...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Mon Dec 07 2026 21:34:07 GMT+0800">
+                
+                    2026-12-07
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-MiniMax-MSA2-Attention/">LLM, MiniMax, MSA2, Attention</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/12/07/minimax-m4-msa2/">阅读全文<span class="seo-reader-text">读懂 MiniMax-M4 的 MSA2：从 4,096 个 token 的选块矩阵，到提前两层的 KV 预取</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
         
             <li class="home-article-item">
 
@@ -1318,78 +1387,6 @@ AllReduc...
                 </div>
             </li>
         
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/05/dflash-dspark/">
-                            图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度
-EAGLE 沿草稿深度逐步运行小模型；DFlash 尝试一次生成整块候选；DSpark 则在并行骨干之后补上轻量串行选词，并决定哪些候选值得交给大模型验证。
-这条路线不是简单地“后一个全面替代前一个”，而是在三个目标之间寻找更好的平衡：草稿计算便宜、预测准确、验证成本可控。
-全文使用同一个例子：
-123输入：我想去大模型...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sun Jul 05 2026 12:00:00 GMT+0800">
-                
-                    2026-07-05
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96-%E6%8A%95%E6%9C%BA%E8%A7%A3%E7%A0%81-DFlash-DSpark/">LLM, 推理优化, 投机解码, DFlash, DSpark</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/05/dflash-dspark/">阅读全文<span class="seo-reader-text">图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
     </ul>
 
     <div class="home-paginator px-7 py-5">
@@ -1420,7 +1417,7 @@ EAGLE 沿草稿深度逐步运行小模型；DFlash 尝试一次生成整块候�
                 
                 <p class="post-count space-x-0.5">
                     <span>
-                        共撰写了 71 篇文章
+                        共撰写了 72 篇文章
                     </span>
                     
                 </p>

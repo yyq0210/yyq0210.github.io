@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MSA2 · 一个 Query 如何选择历史块</title>
+<style>
+:root{--font-size-base:16px;--foreground:#182e42;--background:#fff;--muted:#e4ebef;--border:#a1b3c0;--viz-series-1:#0d7772;color-scheme:light}
+*{box-sizing:border-box}body{margin:24px auto;max-width:780px;padding:0 18px 24px;color:var(--foreground);background:var(--background);font:16px/1.5 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+h1{font-size:24px;margin:0 0 14px}h3{font-size:17px;margin:0}p{margin:0}.text-small{font-size:14px}label{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+select{color:inherit;background:#fff;border:1px solid #99adb8;padding:5px 12px;border-radius:6px;font:inherit}table{border-collapse:collapse;font-size:14px}th,td{padding:3px;border-bottom:1px solid #dfe8eb}th{font-weight:600}
+#msa2-indexer-block .legend .key.chosen{background:var(--viz-series-1)}#msa2-indexer-block .win{font-weight:700!important}
+</style></head><body><h1>MSA2 索引 · 4,096-token Prefill</h1><section id="msa2-indexer-block">
+  <style>
+    #msa2-indexer-block { display:grid; gap:calc(var(--font-size-base)*.7) }
+    #msa2-indexer-block .two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--font-size-base) }
+    #msa2-indexer-block .two table { width:100%; text-align:center; font-variant-numeric:tabular-nums }
+    #msa2-indexer-block .two td.win { background:color-mix(in srgb,var(--viz-series-1) 22%,var(--background)); font-weight:500 }
+    #msa2-indexer-block .tiles { display:grid; grid-template-columns:repeat(32,minmax(0,1fr)); gap:2px }
+    #msa2-indexer-block .tile { height:8px; background:var(--muted); }
+    #msa2-indexer-block .chosen { background:var(--viz-series-1) }
+    #msa2-indexer-block .future { background:repeating-linear-gradient(120deg,transparent 0 3px,var(--border) 3px 4px) }
+    #msa2-indexer-block .legend { display:flex; flex-wrap:wrap; gap:var(--font-size-base) }
+    #msa2-indexer-block .key { display:inline-block; width:14px; height:8px; margin-right:3px }
+    @media(max-width:520px){ #msa2-indexer-block .two { grid-template-columns:1fr; gap:0 } }
+  </style>
+  <h3>放大一个候选块 B42 · token 672–687</h3>
+  <label class="form-label">Query 位置（从 0 开始）
+    <select class="form-select">
+      <option>4095</option><option>4094</option><option>3071</option><option>1023</option>
+    </select>
+  </label>
+  <p class="text-small">B42 的四个代表 K · A = 672–675，B = 676–679，C = 680–683，D = 684–687</p>
+  <div class="two"></div>
+  <p class="winner tabular-nums" aria-live="polite"></p>
+  <h3>该 Query 的选块名单 · B0 → B255，逐行向右读</h3>
+  <div class="tiles" role="img"></div>
+  <div class="legend text-small"><span><i class="key chosen"></i>选中</span><span><i class="key tile"></i>可见未选</span><span><i class="key future"></i>未来块</span></div>
+  <p class="text-small">点积为模拟数据。演示固定保留首块和当前块，其他可见块按分数补足预算。</p>
+</section>
+<script>
+(() => {
+  const root = document.getElementById('msa2-indexer-block');
+  const control = root.querySelector('select');
+  const tiles = root.querySelector('.tiles');
+  const positions = [4095,4094,3071,1023];
+  function vector(seed) {
+    let state = seed >>> 0;
+    return Float32Array.from({length:128}, () => {
+      state = (Math.imul(state,1664525) + 1013904223) >>> 0;
+      return (state / 4294967296 - .5) * Math.sqrt(12);
+    });
+  }
+  const keys = Array.from({length:1024}, (_,i) => vector(Math.imul(i+1,2654435761)));
+  function dot(q,k) {
+    let sum = 0;
+    for(let d=0;d<128;d++) sum += q[d]*k[d];
+    return sum/Math.sqrt(128);
+  }
+  function render(input) {
+    const pos = positions.includes(input) ? input : 4095;
+    control.value = String(pos);
+    const last = Math.floor(pos/16);
+    const heads = Array.from({length:16},(_,h)=>vector(Math.imul(pos+1,2246822519)+Math.imul(h+1,3266489917)));
+    const candidates = [], focus = [];
+    for(let b=1;b<last;b++){
+      let best = -Infinity;
+      for(const q of heads) {
+        for(let w=0;w<4;w++) {
+          const score = dot(q,keys[4*b+w]);
+          best = Math.max(best,score);
+          if(b===42) focus.push(score);
+        }
+      }
+      candidates.push({b,best});
+    }
+    candidates.sort((a,b)=>b.best-a.best);
+    const chosen = new Set([0,last,...candidates.slice(0,126).map(x=>x.b)]);
+    const high = Math.max(...focus), ix = focus.indexOf(high);
+    const labels = ['A','B','C','D'];
+    function matrix(start) {
+      let rows='';
+      for(let h=start;h<start+8;h++) {
+        const cells = labels.map((_,w) => {
+          const at = 4*h+w;
+          return '<td class="'+(at===ix?'win':'')+'">'+focus[at].toFixed(2)+'</td>';
+        }).join('');
+        rows += '<tr><th scope="row">'+h+'</th>'+cells+'</tr>';
+      }
+      return '<table class="table table-sm" aria-label="索引头 '+start+' 至 '+(start+7)+' 的点积"><thead><tr><th>head</th>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table>';
+    }
+    root.querySelector('.two').innerHTML = matrix(0)+matrix(8);
+    const status = chosen.has(42) ? '选中' : '未选';
+    root.querySelector('.winner').textContent = '64 个分数的最大值 '+high.toFixed(2)+'（head '+Math.floor(ix/4)+'，代表 '+labels[ix%4]+'） → B42 '+status+'。本行共选 '+chosen.size+' / '+(last+1)+' 个可见块。';
+    tiles.innerHTML = Array.from({length:256},(_,b)=>'<span class="tile '+(b>last?'future':chosen.has(b)?'chosen':'')+'"></span>').join('');
+    tiles.setAttribute('aria-label','位置 '+pos+' 选中的块号为 '+[...chosen].sort((a,b)=>a-b).join('、'));
+  }
+  control.addEventListener('change',()=>{
+    const position=Number(control.value);
+    render(position);
+  });
+
+  render(4095);
+})();
+</script>
+
+</body></html>

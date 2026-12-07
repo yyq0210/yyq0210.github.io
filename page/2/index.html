@@ -545,7 +545,7 @@ mjx-container[display="true"] + br {
 
         <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">19</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">20</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -553,7 +553,7 @@ mjx-container[display="true"] + br {
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">71</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">72</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -585,7 +585,7 @@ mjx-container[display="true"] + br {
 </div>
                 <div class="statistics flex justify-around my-2.5">
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">19</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">20</div>
         <div class="label text-third-text-color text-sm">标签</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
@@ -593,7 +593,7 @@ mjx-container[display="true"] + br {
         <div class="label text-third-text-color text-sm">分类</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">71</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">72</div>
         <div class="label text-third-text-color text-sm">文章</div>
     </a>
 </div>
@@ -608,6 +608,78 @@ mjx-container[display="true"] + br {
 			<div class="main-content">
 				<div class="home-content-container">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/07/05/dflash-dspark/">
+                            图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                             图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度
+EAGLE 沿草稿深度逐步运行小模型；DFlash 尝试一次生成整块候选；DSpark 则在并行骨干之后补上轻量串行选词，并决定哪些候选值得交给大模型验证。
+这条路线不是简单地“后一个全面替代前一个”，而是在三个目标之间寻找更好的平衡：草稿计算便宜、预测准确、验证成本可控。
+全文使用同一个例子：
+123输入：我想去大模型...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Jul 05 2026 12:00:00 GMT+0800">
+                
+                    2026-07-05
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/LLM/">LLM</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/LLM-%E6%8E%A8%E7%90%86%E4%BC%98%E5%8C%96-%E6%8A%95%E6%9C%BA%E8%A7%A3%E7%A0%81-DFlash-DSpark/">LLM, 推理优化, 投机解码, DFlash, DSpark</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/07/05/dflash-dspark/">阅读全文<span class="seo-reader-text">图解 DFlash 与 DSpark 从并行草稿到半自回归与验证调度</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
         
             <li class="home-article-item">
 
@@ -1241,76 +1313,6 @@ matmul_v2 已经使用 128B TMA 切片与 swizzle，但仍然先等搬运、再�
                 </div>
             </li>
         
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/06/26/blackwell-matmul-v0/">
-                            Blackwell Matmul V0 完整图解：线程分工、Swizzle、寄存器分片与三级流水线
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             Blackwell Matmul V0 完整图解：线程分工、Swizzle、寄存器分片与三级流水线
-读 Tensor Core GEMM 时，难点往往不是矩阵乘法本身，而是同一个元素不断变化的“位置”：它在全局内存里由哪个线程搬运，进入共享内存后如何重排，最终又落在哪个 lane 的寄存器里？异步复制还没结束时，计算线程又该等谁？
-本文沿着 matmul_v0.cu 的执行过程，把这些问题...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Fri Jun 26 2026 12:00:00 GMT+0800">
-                
-                    2026-06-26
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/cuda/">cuda</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/cuda-blackwell-gemm-cutlass/">cuda, blackwell, gemm, cutlass</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/06/26/blackwell-matmul-v0/">阅读全文<span class="seo-reader-text">Blackwell Matmul V0 完整图解：线程分工、Swizzle、寄存器分片与三级流水线</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
     </ul>
 
     <div class="home-paginator px-7 py-5">
@@ -1341,7 +1343,7 @@ matmul_v2 已经使用 128B TMA 切片与 swizzle，但仍然先等搬运、再�
                 
                 <p class="post-count space-x-0.5">
                     <span>
-                        共撰写了 71 篇文章
+                        共撰写了 72 篇文章
                     </span>
                     
                 </p>
