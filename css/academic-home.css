@@ -50,8 +50,8 @@ p{margin:0 0 .65rem}
 .paper{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);align-items:center;gap:2rem;margin:0;padding:1.875rem 0;border-bottom:1px solid var(--line)}
 .paper:last-child{border-bottom:0;padding-bottom:.25rem}
 .paper-image{position:relative;min-width:0;padding-top:.5rem}
-.overview-button{display:block;overflow:hidden;width:100%;min-height:8rem;padding:0;border:0;border-radius:0;background:#f6f8fa;box-shadow:2px 2px 6px #24314330;cursor:zoom-in}
-.overview-button img{display:block;width:100%;height:auto;min-height:8rem;object-fit:contain;background:#fff}
+.overview-button{display:block;overflow:hidden;width:100%;padding:0;border:0;border-radius:0;background:#fff;box-shadow:2px 2px 6px #24314330;cursor:zoom-in}
+.overview-button img{display:block;width:100%;height:auto;vertical-align:top;background:#fff}
 .zoom-hint{display:block;margin-top:.4rem;color:var(--muted);font-size:.75rem;line-height:1.4;text-align:right}
 .badge{position:absolute;top:0;left:-.4rem;z-index:1;display:inline-block;padding:.15rem .65rem;border-radius:0;background:#00369f;color:white;font-size:.8125rem;font-weight:400;line-height:1.5;letter-spacing:normal}
 .paper-content{min-width:0}
