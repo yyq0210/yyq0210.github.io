@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="keywords" content="Compuer Science, Large Langaue Model">
+    <meta name="keywords" content="LLM Serving, Linear Attention, CUDA, CUTLASS, SGLang">
     
     
-    <meta name="author" content="鱿鱼圈">
+    <meta name="author" content="Yanqi Yu">
     
     <!-- Completely eliminate flash of wrong theme -->
     <script>
@@ -87,14 +87,16 @@
         
         <meta name="description" content="Hexo Theme Redefine, Redefine Your Hexo Journey.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="stay hungry stay foolish">
+<meta property="og:title" content="Yanqi Yu">
 <meta property="og:url" content="https://www.yuyanqi.com/index.html">
-<meta property="og:site_name" content="stay hungry stay foolish">
+<meta property="og:site_name" content="Yanqi Yu">
 <meta property="og:description" content="Hexo Theme Redefine, Redefine Your Hexo Journey.">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://www.yuyanqi.com/images/redefine-og.webp">
-<meta property="article:author" content="鱿鱼圈">
-<meta property="article:tag" content="Compuer Science, Large Langaue Model">
+<meta property="article:published_time" content="2026-12-11T14:10:57.394Z">
+<meta property="article:modified_time" content="2026-12-11T14:10:57.394Z">
+<meta property="article:author" content="Yanqi Yu">
+<meta property="article:tag" content="LLM Serving, Linear Attention, CUDA, CUTLASS, SGLang">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://www.yuyanqi.com/images/redefine-og.webp">
     
@@ -108,7 +110,7 @@
     
     <title>
         
-            stay hungry stay foolish - 记录思考，分享成长
+            Yanqi Yu - LLM Serving · Linear Attention · State Compression
         
     </title>
 
@@ -277,7 +279,7 @@
 
     <script id="hexo-configurations">
     window.config = {"hostname":"www.yuyanqi.com","root":"/","language":"zh-CN"};
-    window.theme = {"articles":{"style":{"font_size":"16px","line_height":1.5,"image_border_radius":"14px","image_alignment":"center","image_caption":false,"link_icon":true,"delete_mask":false,"title_alignment":"left","headings_top_spacing":{"h1":"3.2rem","h2":"2.4rem","h3":"1.9rem","h4":"1.6rem","h5":"1.4rem","h6":"1.3rem"}},"word_count":{"enable":true,"count":true,"min2read":true},"author_label":{"enable":true,"auto":false,"list":[]},"code_block":{"copy":true,"style":"mac","highlight_theme":{"light":"github","dark":"vs2015"},"font":{"enable":false,"family":null,"url":null}},"toc":{"enable":true,"max_depth":3,"number":false,"expand":true,"init_open":true},"copyright":{"enable":true,"default":"cc_by_nc_sa"},"lazyload":true,"pangu_js":false,"recommendation":{"enable":false,"title":"推荐阅读","limit":3,"mobile_limit":2,"placeholder":"/images/wallhaven-wqery6-light.webp","skip_dirs":[]}},"colors":{"primary":"#A31F34","secondary":null,"default_mode":"light"},"global":{"fonts":{"chinese":{"enable":true,"family":"Noto Sans SC","url":"https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"},"english":{"enable":false,"family":null,"url":null},"title":{"enable":false,"family":null,"url":null}},"content_max_width":"1000px","sidebar_width":"210px","hover":{"shadow":true,"scale":false},"scroll_progress":{"bar":false,"percentage":true},"website_counter":{"url":"https://cn.vercount.one/js","enable":true,"site_pv":true,"site_uv":true,"post_pv":true},"single_page":true,"preloader":{"enable":false,"custom_message":null},"side_tools":{"gear_rotation":true,"auto_expand":false},"open_graph":{"enable":true,"image":"/images/redefine-og.webp","description":"Hexo Theme Redefine, Redefine Your Hexo Journey."},"google_analytics":{"enable":false,"id":null}},"home_banner":{"enable":true,"style":"fixed","image":{"light":"/images/wallhaven-wqery6-light.webp","dark":"/images/wallhaven-wqery6-dark.webp"},"title":"欢迎来到鱿鱼圈的博客","subtitle":{"text":[],"hitokoto":{"enable":false,"show_author":false,"api":"https://v1.hitokoto.cn"},"typing_speed":100,"backing_speed":80,"starting_delay":500,"backing_delay":1500,"loop":true,"smart_backspace":true},"text_color":{"light":"#fff","dark":"#d1d1b6"},"text_style":{"title_size":"2.8rem","subtitle_size":"1.5rem","line_height":1.2},"custom_font":{"enable":false,"family":null,"url":null},"social_links":{"enable":false,"style":"default","links":[{"icon":"fa-brands fa-github","url":null},{"icon":"fa-brands fa-twitter","url":null},{"icon":"fa-solid fa-at","url":"you@example.com"},{"icon":"fa-brands fa-telegram","url":null},{"icon":"/images/custom-icon.svg","url":null}],"qrs":[{"icon":"fa-brands fa-weixin","qr":null},{"icon":"/images/custom-icon.svg","qr":null}]}},"plugins":{"feed":{"enable":false},"aplayer":{"enable":false,"type":"fixed","audios":[{"name":null,"artist":null,"url":null,"cover":null,"lrc":null}]},"mermaid":{"enable":true,"version":"11.4.1","theme":{"light":"default","dark":"dark"}}},"version":"2.9.0","navbar":{"auto_hide":false,"color":{"left":"#f78736","right":"#367df7","transparency":35},"width":{"home":"1200px","pages":"1000px"},"links":{"Home":{"path":"/","icon":"fa-regular fa-house"}},"search":{"enable":false,"preload":true}},"page_templates":{"friends_column":2,"tags_style":"blur","masonry":{"batch_size":12,"initial_batch_size":24}},"home":{"sidebar":{"enable":true,"position":"left","first_item":"menu","announcement":null,"show_on_mobile":true,"links":null},"article_date_format":"auto","excerpt_length":200,"categories":{"enable":true,"limit":3},"tags":{"enable":true,"limit":3},"intro":{"enable":true,"content":"Hi, I'm **Yu Yanqi** (鱿鱼圈), a master's student in Computer Science.\n\nMy interests include **LLMs**, **AI infrastructure**, and **Deep Learning Systems**.\n"}},"footer":{"runtime":true,"icon":"<i class=\"fa-solid fa-heart fa-beat\" style=\"--fa-animation-duration: 0.5s; color: #f54545\"></i>","start":"2022/8/17 11:45:14","statistics":true,"customize":null,"icp":{"enable":false,"number":null,"url":null}},"footerStart":"2022/8/17 11:45:14","mermaid":{"style":{"light":"default","dark":"dark"}}};
+    window.theme = {"articles":{"style":{"font_size":"16px","line_height":1.5,"image_border_radius":"14px","image_alignment":"center","image_caption":false,"link_icon":true,"delete_mask":false,"title_alignment":"left","headings_top_spacing":{"h1":"3.2rem","h2":"2.4rem","h3":"1.9rem","h4":"1.6rem","h5":"1.4rem","h6":"1.3rem"}},"word_count":{"enable":true,"count":true,"min2read":true},"author_label":{"enable":true,"auto":false,"list":[]},"code_block":{"copy":true,"style":"mac","highlight_theme":{"light":"github","dark":"vs2015"},"font":{"enable":false,"family":null,"url":null}},"toc":{"enable":true,"max_depth":3,"number":false,"expand":true,"init_open":true},"copyright":{"enable":true,"default":"cc_by_nc_sa"},"lazyload":true,"pangu_js":false,"recommendation":{"enable":false,"title":"推荐阅读","limit":3,"mobile_limit":2,"placeholder":"/images/wallhaven-wqery6-light.webp","skip_dirs":[]}},"colors":{"primary":"#A31F34","secondary":null,"default_mode":"light"},"global":{"fonts":{"chinese":{"enable":true,"family":"Noto Sans SC","url":"https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"},"english":{"enable":false,"family":null,"url":null},"title":{"enable":false,"family":null,"url":null}},"content_max_width":"1000px","sidebar_width":"210px","hover":{"shadow":true,"scale":false},"scroll_progress":{"bar":false,"percentage":true},"website_counter":{"url":"https://cn.vercount.one/js","enable":true,"site_pv":true,"site_uv":true,"post_pv":true},"single_page":true,"preloader":{"enable":false,"custom_message":null},"side_tools":{"gear_rotation":true,"auto_expand":false},"open_graph":{"enable":true,"image":"/images/redefine-og.webp","description":"Hexo Theme Redefine, Redefine Your Hexo Journey."},"google_analytics":{"enable":false,"id":null}},"home_banner":{"enable":true,"style":"fixed","image":{"light":"/images/wallhaven-wqery6-light.webp","dark":"/images/wallhaven-wqery6-dark.webp"},"title":"Yanqi Yu's Blog","subtitle":{"text":[],"hitokoto":{"enable":false,"show_author":false,"api":"https://v1.hitokoto.cn"},"typing_speed":100,"backing_speed":80,"starting_delay":500,"backing_delay":1500,"loop":true,"smart_backspace":true},"text_color":{"light":"#fff","dark":"#d1d1b6"},"text_style":{"title_size":"2.8rem","subtitle_size":"1.5rem","line_height":1.2},"custom_font":{"enable":false,"family":null,"url":null},"social_links":{"enable":false,"style":"default","links":[{"icon":"fa-brands fa-github","url":null},{"icon":"fa-brands fa-twitter","url":null},{"icon":"fa-solid fa-at","url":"you@example.com"},{"icon":"fa-brands fa-telegram","url":null},{"icon":"/images/custom-icon.svg","url":null}],"qrs":[{"icon":"fa-brands fa-weixin","qr":null},{"icon":"/images/custom-icon.svg","qr":null}]}},"plugins":{"feed":{"enable":false},"aplayer":{"enable":false,"type":"fixed","audios":[{"name":null,"artist":null,"url":null,"cover":null,"lrc":null}]},"mermaid":{"enable":true,"version":"11.4.1","theme":{"light":"default","dark":"dark"}}},"version":"2.9.0","navbar":{"auto_hide":false,"color":{"left":"#f78736","right":"#367df7","transparency":35},"width":{"home":"1200px","pages":"1000px"},"links":{"Home":{"path":"/","icon":"fa-regular fa-house"},"Blog":{"path":"/blog/","icon":"fa-regular fa-newspaper"},"Archives":{"path":"/archives","icon":"fa-regular fa-archive"},"GitHub":{"path":"https://github.com/yyq0210","icon":"fa-brands fa-github"}},"search":{"enable":false,"preload":true}},"page_templates":{"friends_column":2,"tags_style":"blur","masonry":{"batch_size":12,"initial_batch_size":24}},"home":{"sidebar":{"enable":true,"position":"left","first_item":"menu","announcement":null,"show_on_mobile":true,"links":null},"article_date_format":"auto","excerpt_length":200,"categories":{"enable":true,"limit":3},"tags":{"enable":true,"limit":3},"intro":{"enable":true,"content":"Hi, I'm **Yu Yanqi** (鱿鱼圈), a master's student in Computer Science.\n\nMy interests include **LLMs**, **AI infrastructure**, and **Deep Learning Systems**.\n"}},"footer":{"runtime":true,"icon":"<i class=\"fa-solid fa-heart fa-beat\" style=\"--fa-animation-duration: 0.5s; color: #f54545\"></i>","start":"2022/8/17 11:45:14","statistics":true,"customize":null,"icp":{"enable":false,"number":null,"url":null}},"footerStart":"2022/8/17 11:45:14","mermaid":{"style":{"light":"default","dark":"dark"}}};
     window.lang_ago = {"second":"%s 秒前","minute":"%s 分钟前","hour":"%s 小时前","day":"%s 天前","week":"%s 周前","month":"%s 个月前","year":"%s 年前"};
     window.i18n = {"search":"站内搜索您需要的内容...","toc":"目录","prev":"上一页","next":"下一页","prev_posts":"上一篇","next_posts":"下一篇","page":"第 %d 页","recent_posts":"最新文章","share":"分享","powered_by":"由 %s 驱动","theme":"主题","rss_feed":"RSS Feed","category":"分类","categories":"分类","tag":"标签","tags":"标签","post":"文章","posts":"文章","tagcloud":"标签云","comment":"评论","comments":"评论","top":"置顶","sticky":"置顶","go-back-home":"回到首页","masonry_loading":"照片加载中...","image_viewer":"图片查看器","close":"关闭","exif":{"title":"EXIF","cards":{"camera":"相机","lens":"镜头","exposure":"曝光","other":"其他"},"fields":{"make":"品牌","model":"机型","date_taken":"拍摄时间","lens_model":"镜头","focal_length":"焦距","focus_mode":"对焦模式","shutter":"快门","aperture":"光圈","iso":"感光度","exposure_program":"曝光程序","exposure_compensation":"曝光补偿","metering_mode":"测光模式","flash":"闪光灯","white_balance":"白平衡","latitude":"纬度","longitude":"经度","altitude":"海拔"},"status":{"loading":"加载中...","no_exif":"无 EXIF 信息","library_missing":"EXIF 库未加载","image_source_missing":"图片地址不可用","unavailable":"EXIF 不可用（可能被 CORS 阻止或缺少元数据）","flag_unavailable":"EXIF 不可用"}},"home":"首页","archive":"归档","archives":"归档","about":"关于","links":"链接","link":"链接","friends":"友情链接","friend":"友情链接","timeline":"时间轴","shuoshuo":"说说","bookmarks":"书签","site_uv":"访问人数","site_pv":"总访问量","read_more":"阅读全文","wordcount":"字","min2read":"分钟","changelog":"更新日志","status":"状态","runtime":"博客已运行","days":"天","hours":"小时","minutes":"分钟","seconds":"秒","optimized_by":"并由 Evan 进行优化","rights":"版权所有","site_posts":"共撰写了 %s 篇文章","site_wordcount":"共 %s 字","copyright":{"title":"标题","author":"作者","link":"链接","create_time":"创建于","update_time":"更新于","license_title":"版权声明","license_content":"本文章采用 %s 进行许可。","all_rights_reserved":"版权所有 &#169 %s，禁止转载。","public_domain":"本文为公有领域作品，可自由转载、引用。"},"ago":{"second":"%s 秒前","minute":"%s 分钟前","hour":"%s 小时前","day":"%s 天前","week":"%s 周前","month":"%s 个月前","year":"%s 年前"},"create_time":"创建","update_time":"更新","expired":"这篇文章最后更新于 %s 天前，内容可能已经过时。"};
     window.data = {"masonry":false};
@@ -430,106 +432,17 @@ mjx-container[display="true"] + br {
 <main class="page-container" id="swup">
 
 	
-	
-    <style>
-        .home-banner-container {
-            background: none !important;
-        }
-        .home-article-item,
-        .sidebar-links,
-        .sidebar-content,
-        a.page-number,
-        a.extend,
-        .sidebar-links .links:hover,
-        .right-bottom-tools,
-        footer.footer {
-            background-color: var(--background-color-transparent-80) !important;
-        }
-        .right-bottom-tools:hover,
-        a.page-number:hover,
-        a.extend:hover {
-            background-color: var(--primary-color) !important;
-        }
-        .site-info,
-        .home-article-sticky-label {
-            background-color: var(--background-color-transparent-15) !important;
-        }
-        .home-article-sticky-label {
-            backdrop-filter: none !important;
-        }
-    </style>
-    <div class="home-banner-background transition-fade fixed top-0 left-0 w-screen h-screen scale-125 sm:scale-110 box-border will-change-transform bg-cover">
-        <img src="/images/wallhaven-wqery6-light.webp" alt="home-banner-background" class="w-full h-full object-cover dark:hidden">
-        <img src="/images/wallhaven-wqery6-dark.webp" alt="home-banner-background" class="w-full h-full object-cover hidden dark:block">
-    </div>
-
-
-<div class="home-banner-container flex justify-center items-center transition-fade relative">
-    
-    <div class="content mt-8 flex flex-col justify-center items-center transition-fade-down">
-        <div class="description flex flex-col justify-center items-center w-screen font-medium text-center"
-        
-        >
-            <div class="home-banner-title">
-                欢迎来到鱿鱼圈的博客
-            </div>
-            
-            
-                <div class="home-banner-intro markdown-body">
-                    <p>Hi, I’m <strong>Yu Yanqi</strong> (鱿鱼圈), a master’s student in Computer Science.</p>
-<p>My interests include <strong>LLMs</strong>, <strong>AI infrastructure</strong>, and <strong>Deep Learning Systems</strong>.</p>
-
-                </div>
-            
-            
-            
-            
-            
-        </div>
-        
-    </div>
-    <style>
-        /* Mobile-specific QR code styles */
-        .qr-toggle-item.qr-active .qr-popup {
-            visibility: visible !important;
-            opacity: 1 !important;
-            transform: translateY(0) !important;
-        }
-        
-        /* Prevent button from staying in focus/hover state on mobile */
-        @media (hover: none) and (pointer: coarse) {
-            .qr-toggle-item:focus,
-            .qr-toggle-item:hover {
-                background-color: transparent;
-            }
-            
-            .qr-toggle-item .qr-trigger:focus,
-            .qr-toggle-item .qr-trigger:hover {
-                background-color: transparent;
-                color: inherit;
-            }
-            
-            /* Only show active state when explicitly toggled */
-            .qr-popup {
-                visibility: hidden !important;
-                opacity: 0 !important;
-            }
-        }
-    </style>
-</div>
-
-	
 
 	<div class="main-content-container flex flex-col justify-between min-h-dvh">
 		<div class="main-content-header">
 			<header class="navbar-container px-6 md:px-12">
-    <div class="navbar-content transition-navbar has-home-banner">
+    <div class="navbar-content transition-navbar ">
         <div class="left">
             
             <a class="logo-title" href="/">
-                <h1>
-                stay hungry stay foolish
-                </h1>
+                
+                Yanqi Yu
+                
             </a>
         </div>
 
@@ -548,6 +461,57 @@ mjx-container[display="true"] + br {
                                         >
                                     <i class="fa-regular fa-house fa-fw"></i>
                                     首页
+                                    
+                                </a>
+
+                                <!-- Submenu -->
+                                
+                            </li>
+                    
+                        
+                            
+
+                            <li class="navbar-item">
+                                <!-- Menu -->
+                                <a class=""
+                                   href="/blog/"
+                                        >
+                                    <i class="fa-regular fa-newspaper fa-fw"></i>
+                                    BLOG
+                                    
+                                </a>
+
+                                <!-- Submenu -->
+                                
+                            </li>
+                    
+                        
+                            
+
+                            <li class="navbar-item">
+                                <!-- Menu -->
+                                <a class=""
+                                   href="/archives"
+                                        >
+                                    <i class="fa-regular fa-archive fa-fw"></i>
+                                    归档
+                                    
+                                </a>
+
+                                <!-- Submenu -->
+                                
+                            </li>
+                    
+                        
+                            
+
+                            <li class="navbar-item">
+                                <!-- Menu -->
+                                <a class=""
+                                   target="_blank" rel="noopener" href="https://github.com/yyq0210"
+                                        >
+                                    <i class="fa-brands fa-github fa-fw"></i>
+                                    GITHUB
                                     
                                 </a>
 
@@ -592,6 +556,66 @@ mjx-container[display="true"] + br {
                         
                     </li>
             
+                
+                    
+
+                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
+                        
+                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full "
+                           href="/blog/"
+                        >
+                            <span>
+                                BLOG
+                            </span>
+                            
+                                <i class="fa-regular fa-newspaper fa-sm fa-fw"></i>
+                            
+                        </a>
+                        
+
+                        
+                    </li>
+            
+                
+                    
+
+                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
+                        
+                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full "
+                           href="/archives"
+                        >
+                            <span>
+                                归档
+                            </span>
+                            
+                                <i class="fa-regular fa-archive fa-sm fa-fw"></i>
+                            
+                        </a>
+                        
+
+                        
+                    </li>
+            
+                
+                    
+
+                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
+                        
+                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full "
+                           target="_blank" rel="noopener" href="https://github.com/yyq0210"
+                        >
+                            <span>
+                                GITHUB
+                            </span>
+                            
+                                <i class="fa-brands fa-github fa-sm fa-fw"></i>
+                            
+                        </a>
+                        
+
+                        
+                    </li>
+            
 
             
             
@@ -622,781 +646,302 @@ mjx-container[display="true"] + br {
 
 		<div class="main-content-body transition-fade-up">
 			
-			<div class="home-sidebar-container">
-    <div class="sticky-container sticky">
-        
-        
-            
-            <div class="sidebar-content" >
-                <div class="avatar flex justify-center">
-    <img src="/images/sdq.png">
-</div>
-                <div class="author flex flex-col justify-center my-2.5 mx-0">
-    <div class="name">鱿鱼圈</div>
-    
-        <div class="label">Lv5</div>
-    
-</div>
-                <div class="statistics flex justify-around my-2.5">
-    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">20</div>
-        <div class="label text-third-text-color text-sm">标签</div>
-    </a>
-    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">9</div>
-        <div class="label text-third-text-color text-sm">分类</div>
-    </a>
-    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">72</div>
-        <div class="label text-third-text-color text-sm">文章</div>
-    </a>
-</div>
-            </div>
-        
-
-    </div>
-</div>
-
-			
 
 			<div class="main-content">
-				<div class="home-content-container">
-    <ul class="home-article-list">
-        
-            <li class="home-article-item">
+				<div class="page-template-container">
+	
 
-                
+	
 
-                
+	<div class="page-template-content markdown-body">
+		
+		<h1></h1>
+		
 
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/12/07/minimax-m4-msa2/">
-                            读懂 MiniMax-M4 的 MSA2：从 4,096 个 token 的选块矩阵，到提前两层的 KV 预取
-                        </a>
-                    </h3>
+		
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="home" href="#about">Homepage</a>
+      <div class="nav-links">
+        <a href="#about" class="active">About Me</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="/blog/">Blog</a>
+      </div>
+    </nav>
+  </header>
+  <div class="layout">
+    <aside class="profile" aria-label="Profile">
+      <img lazyload="" src="/images/loading.svg" data-src="/index.htmlimages" alt="Yanqi Yu's profile avatar" width="190" height="190">
+      <h1>Yanqi Yu <span class="name-cn" lang="zh-CN">余彦琦</span></h1>
+      <p class="profile-focus"><span>LLM Serving</span><br><span>Linear Attention</span><br><span>State Compression</span></p>
+      <div class="affiliation">
+        <div class="affiliation-row">
+          <span class="icon-tile" aria-hidden="true">🎓</span>
+          <span>East China Normal University</span>
+        </div>
+        <div class="affiliation-row">
+          <span class="icon-tile" aria-hidden="true">🐱</span>
+          <span>Meituan LongCat</span>
+        </div>
+      </div>
+      <ul class="contact-list">
+        <li>
+          <a class="contact-link contact-email" href="mailto:yqyu@stu.ecnu.edu.cn">
+            <span class="icon-tile"><img lazyload="" src="/images/loading.svg" data-src="/index.htmlimages" alt="" aria-hidden="true" width="28" height="28"></span>
+            <span>Email</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-link contact-github" target="_blank" rel="noopener" href="https://github.com/yyq0210">
+            <span class="icon-tile"><img lazyload="" src="/images/loading.svg" data-src="/index.htmlimages" alt="" aria-hidden="true" width="28" height="28"></span>
+            <span>GitHub</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-link contact-scholar" target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=U_KnYT8AAAAJ&amp;hl=zh-CN">
+            <span class="icon-tile"><img lazyload="" src="/images/loading.svg" data-src="/index.htmlimages" alt="" aria-hidden="true" width="28" height="28"></span>
+            <span>Google Scholar</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-link" href="/blog/">
+            <span class="icon-tile" aria-hidden="true">📝</span>
+            <span>Blog</span>
+          </a>
+        </li>
+      </ul>
+      <a class="email-address" href="mailto:yqyu@stu.ecnu.edu.cn">yqyu@stu.ecnu.edu.cn<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>
+    </aside>
 
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             读懂 MiniMax-M4 的 MSA2：从 4,096 个 token 的选块矩阵，到提前两层的 KV 预取
-读 MiniMax-M4 架构图时，先找 Figure 3 右侧紫色的 Indexer，再顺着 Top-k 箭头走到中间的 Sparse Attention。这根箭头传的是一串整数。比如整数 80 表示「把第 80 块的主 KV 交给我」。Indexer 的工作到选出块号为止。块...
-                        
-                    </div>
+    <main id="main">
+      <section id="about" class="about">
+        <h2><span aria-hidden="true">👋</span> About Me</h2>
+        <p>Hi, I'm <strong>Yanqi Yu</strong>（余彦琦）. I am a master's student at <strong>East China Normal University</strong> and an intern at <strong>Meituan LongCat</strong>. I write technical notes on CUDA, CUTLASS/CuTe, and LLM inference systems on my <a href="/blog/">blog</a>.</p>
+        <p>My research focuses on <strong>LLM serving, hybrid linear attention, and recurrent-state compression / quantization</strong>. I am interested in making long-context hybrid models cheaper to serve without giving up quality—especially around prefix caching, state checkpoints, and kernel-level efficiency.</p>
+        <p>Previously, I interned at <strong>Xiaohongshu</strong> as a search-engine engineer, and at <strong>Zhonghao Xinying (中昊芯英)</strong> as an AI operator development engineer.</p>
+        <p class="contact-note">Feel free to reach out by <a class="link" href="mailto:yqyu@stu.ecnu.edu.cn">email<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a> to discuss research and collaboration.</p>
+      </section>
 
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Mon Dec 07 2026 21:34:07 GMT+0800">
-                
-                    2026-12-07
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-MiniMax-MSA2-Attention/">LLM, MiniMax, MSA2, Attention</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
+      <section id="publications">
+        <div class="section-heading">
+          <h2><span aria-hidden="true">📝</span> Publications</h2>
+          <a class="section-link" target="_blank" rel="noopener" href="https://scholar.google.com/citations?user=U_KnYT8AAAAJ&amp;hl=zh-CN">Google Scholar<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>
+        </div>
+        <p class="section-note">Selected papers.</p>
+
+        <article class="paper">
+          <div class="paper-image">
+            <span class="badge">Preprint · 2026</span>
+            <button class="overview-button" type="button" data-overview-src="/images/academic/dasc-teaser.svg" data-overview-title="dasc: Decay-Aware State Compression for Hybrid Linear-Attention Serving" aria-label="Enlarge overview: dasc">
+              <img lazyload="" src="/images/loading.svg" data-src="/index.htmlimages" alt="Overview figure of dasc">
+            </button>
+            <span class="zoom-hint">Click to enlarge</span>
+          </div>
+          <div class="paper-content">
+            <h3 class="paper-title"><a class="link" target="_blank" rel="noopener" href="https://arxiv.org/abs/2608.30386">dasc: Decay-Aware State Compression for Hybrid Linear-Attention Serving<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></h3>
+            <p class="authors"><strong>Yanqi Yu</strong>, Pingwei Sun, Jianchao Tan, Tao Zhang, Yuchen Xie, Xunliang Cai, Yao Liu</p>
+            <p class="paper-desc">Compresses hybrid linear-attention state checkpoints using weight-derived retention horizons, with ragged packing and optional suffix refresh for SGLang serving.</p>
+            <div class="paper-links">
+              <a class="link" target="_blank" rel="noopener" href="https://arxiv.org/abs/2608.30386">Paper<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>
+              <a class="link" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2608.30386">PDF<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>
+              <button class="bib-button" type="button" data-bib="dasc">Copy BibTeX</button>
+            </div>
+            <details class="bib-details">
+              <summary>Show citation</summary>
+              <pre id="bib-dasc">@article{yu2026dasc,
+  title={dasc: Decay-Aware State Compression for Hybrid Linear-Attention Serving},
+  author={Yu, Yanqi and Sun, Pingwei and Tan, Jianchao and Zhang, Tao and Xie, Yuchen and Cai, Xunliang and Liu, Yao},
+  journal={arXiv preprint arXiv:2608.30386},
+  year={2026}
+}</pre>
+            </details>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-image">
+            <span class="badge">Preprint · 2026</span>
+            <button class="overview-button" type="button" data-overview-src="/images/academic/damp-teaser.png" data-overview-title="DAMP: Decay-Aware Mixed-Precision Recurrent-State Quantization" aria-label="Enlarge overview: DAMP">
+              <img lazyload="" src="/images/loading.svg" data-src="/index.htmlimages" alt="Overview figure of DAMP">
+            </button>
+            <span class="zoom-hint">Click to enlarge</span>
+          </div>
+          <div class="paper-content">
+            <h3 class="paper-title"><a class="link" target="_blank" rel="noopener" href="https://arxiv.org/abs/2608.27513">DAMP: Decay-Aware Mixed-Precision Recurrent-State Quantization<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></h3>
+            <p class="authors">Tao Zhang, Jianchao Tan, Pingwei Sun, <strong>Yanqi Yu</strong>, Zunhai Su, Zixu Jiang, Yuchen Xie, Xunliang Cai, Ziqian Zeng</p>
+            <p class="paper-desc">Post-training mixed-precision quantization for GDN/KDA recurrent states, keeping high-risk channels in higher precision under a fixed storage budget.</p>
+            <div class="paper-links">
+              <a class="link" target="_blank" rel="noopener" href="https://arxiv.org/abs/2608.27513">Paper<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>
+              <a class="link" target="_blank" rel="noopener" href="https://arxiv.org/pdf/2608.27513">PDF<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>
+              <button class="bib-button" type="button" data-bib="damp">Copy BibTeX</button>
+            </div>
+            <details class="bib-details">
+              <summary>Show citation</summary>
+              <pre id="bib-damp">@article{zhang2026damp,
+  title={DAMP: Decay-Aware Mixed-Precision Recurrent-State Quantization},
+  author={Zhang, Tao and Tan, Jianchao and Sun, Pingwei and Yu, Yanqi and Su, Zunhai and Jiang, Zixu and Xie, Yuchen and Cai, Xunliang and Zeng, Ziqian},
+  journal={arXiv preprint arXiv:2608.27513},
+  year={2026}
+}</pre>
+            </details>
+          </div>
+        </article>
+      </section>
+
+      <section id="education">
+        <h2><span aria-hidden="true">🎓</span> Education</h2>
+        <div class="entry">
+          <div class="entry-top">
+            <h3>East China Normal University</h3>
+            <span class="date">Present</span>
+          </div>
+          <p>MSc student · 华东师范大学（硕士在读）</p>
+        </div>
+      </section>
+
+      <section id="experience">
+        <h2><span aria-hidden="true">💻</span> Research &amp; Experience</h2>
+
+        <div class="entry">
+          <div class="entry-top">
+            <h3>Meituan LongCat</h3>
+            <span class="date">Present</span>
+          </div>
+          <p class="role">Research Intern</p>
+          <ul class="entry-details">
+            <li>Hybrid linear-attention serving: state checkpoint compression and recurrent-state quantization for long-context inference.</li>
+            <li>Work on dasc and DAMP with Meituan collaborators, including SGLang-side evaluation of TTFT / E2E and accuracy trade-offs.</li>
+            <li>Focus on making GDN/KDA-style recurrent states cheaper to store and update without collapsing reasoning quality.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-top">
+            <h3>Xiaohongshu</h3>
+            <span class="date"></span>
+          </div>
+          <p class="role">搜索引擎研发工程师</p>
+          <ul class="entry-details">
+            <li>Search engine development and related online serving / ranking infrastructure.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-top">
+            <h3>Zhonghao Xinying（中昊芯英）</h3>
+            <span class="date"></span>
+          </div>
+          <p class="role">AI 算子开发工程师</p>
+          <ul class="entry-details">
+            <li>AI operator development for GPU / NPU kernels, with emphasis on correctness and performance.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="open-source">
+        <h2><span aria-hidden="true">🌱</span> Open Source &amp; Writing</h2>
+        <div class="entry">
+          <div class="entry-top">
+            <h3><a href="/blog/">Technical Blog</a></h3>
+            <span class="date">Ongoing</span>
+          </div>
+          <p class="role">Author · yuyanqi.com</p>
+          <p>Notes on CUDA, CUTLASS/CuTe, Blackwell GEMM, SGLang, and LLM inference systems.</p>
+          <a class="text-link" href="/blog/">Browse posts</a>
+        </div>
+        <div class="entry">
+          <div class="entry-top">
+            <h3><a class="link" target="_blank" rel="noopener" href="https://github.com/yyq0210/LLM-Distribued-reasoning">LLM Distributed Reasoning<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></h3>
+            <span class="date">2026</span>
+          </div>
+          <p class="role">Tutorial · TokenSpeed communication lessons</p>
+          <p>A hands-on series on AllReduce, TP/DP/PP/EP, Attention parallel softmax, MoE communication, and Attention parallel optimizations.</p>
+          <a class="text-link" target="_blank" rel="noopener" href="https://github.com/yyq0210/LLM-Distribued-reasoning">Explore the project<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>
+        </div>
+      </section>
+
+      <footer>
+        <p>© 2026 Yanqi Yu <span>Last updated: December 2026</span></p>
+        <a href="#about">Back to top</a>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="overview-dialog" id="overview-dialog">
+    <div class="dialog-header">
+      <h2 id="overview-dialog-title">Overview</h2>
+      <button class="dialog-close" type="button" id="overview-dialog-close">Close</button>
     </div>
+    <img class="dialog-image" id="overview-dialog-image" alt="">
+  </dialog>
 
-    <a href="/2026/12/07/minimax-m4-msa2/">阅读全文<span class="seo-reader-text">读懂 MiniMax-M4 的 MSA2：从 4,096 个 token 的选块矩阵，到提前两层的 KV 预取</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+  <script>
+    (function () {
+      var dialog = document.getElementById('overview-dialog');
+      var dialogImg = document.getElementById('overview-dialog-image');
+      var dialogTitle = document.getElementById('overview-dialog-title');
+      var closeBtn = document.getElementById('overview-dialog-close');
+
+      document.querySelectorAll('.overview-button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          dialogImg.src = btn.getAttribute('data-overview-src');
+          dialogImg.alt = btn.getAttribute('data-overview-title') || 'Overview';
+          dialogTitle.textContent = btn.getAttribute('data-overview-title') || 'Overview';
+          if (typeof dialog.showModal === 'function') dialog.showModal();
+        });
+      });
+
+      closeBtn.addEventListener('click', function () { dialog.close(); });
+      dialog.addEventListener('click', function (e) {
+        if (e.target === dialog) dialog.close();
+      });
+
+      document.querySelectorAll('.bib-button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var pre = document.getElementById('bib-' + btn.getAttribute('data-bib'));
+          if (!pre) return;
+          var text = pre.textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              var old = btn.textContent;
+              btn.textContent = 'Copied';
+              setTimeout(function () { btn.textContent = old; }, 1200);
+            });
+          }
+        });
+      });
+
+      var links = document.querySelectorAll('.nav-links a[href^="#"]');
+      function setActive() {
+        var sections = ['about', 'publications', 'education', 'experience'];
+        var current = 'about';
+        sections.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el && el.getBoundingClientRect().top <= 120) current = id;
+        });
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+        });
+      }
+      window.addEventListener('scroll', setActive, { passive: true });
+      setActive();
+    })();
+  </script>
+
+	</div>
+
+	<div class="page-template-comments">
+		
+	</div>
 </div>
 
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/26/tokenspeed-08-attention-optimization/">
-                            第八章 Attention 并行优化
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             第八章 Attention 并行优化
-第七章从 AllGather、AllToAll 讲到 MoE 的 SP；这一章继续追踪 MoE 输出如何进入 Attention、哪些通信可以移动、长短请求怎样重新分工、KV 分片后怎样正确恢复答案。每次改变布局，都同时检查三件事：每卡有哪些 token、每个 token 有多少特征、权重放在哪里。
-按“最新 V4 系列”的要求，本章固定采用 Deep...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sun Jul 26 2026 10:00:00 GMT+0800">
-                
-                    2026-07-26
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/26/tokenspeed-08-attention-optimization/">阅读全文<span class="seo-reader-text">第八章 Attention 并行优化</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/25/tokenspeed-07-moe-parallel/">
-                            第七课 MoE 并行与通信
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             第七课 MoE 并行与通信
-按三个版本依次理解：先用 AllGather 分发全部 token，再改为 AllToAll 按专家目的地发送，最后用 SP 减少 TP 组内的重复 token 激活与计算。 AllToAll 改的是专家之间怎样收发，SP 改的是层间怎样保存和处理 token；这是便于学习的顺序，两种选择可以独立组合。
-返回教程入口 · 前置知识：线性层的 Row 与 Colu...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sat Jul 25 2026 10:00:00 GMT+0800">
-                
-                    2026-07-25
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/25/tokenspeed-07-moe-parallel/">阅读全文<span class="seo-reader-text">第七课 MoE 并行与通信</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/24/tokenspeed-06-attention-softmax/">
-                            第六课 Attention 如何切分 Q K V 与合并 Softmax
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             第六课 Attention 如何切分 Q K V 与合并 Softmax
-是否需要跨卡合并 softmax，取决于同一个 query、同一个 head 的 key 集合有没有被切开。 普通按 head 的 TP 各自完成完整 softmax；若历史 K/V 分布在多张卡，每张卡只算部分 key，就需要恢复全局归一化。
-本课先讲标准 softmax attention，再对应本地 Token...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Fri Jul 24 2026 10:00:00 GMT+0800">
-                
-                    2026-07-24
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/24/tokenspeed-06-attention-softmax/">阅读全文<span class="seo-reader-text">第六课 Attention 如何切分 Q K V 与合并 Softmax</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/23/tokenspeed-05-tp-dp-pp-ep/">
-                            第五课 TP DP PP EP 分别把什么分给 GPU
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             第五课 TP DP PP EP 分别把什么分给 GPU
-先记住四个分工对象：TP 分同一层的张量，DP 分不同请求，PP 分不同层，EP 分不同专家。 它们描述逻辑分工，不直接规定单机或多机。
-这份讲解对应本地 TokenSpeed 提交 8289d0f4a9e122cec9ad7bc7bbb843fd9ade1613。完整模型的 DP、PP、EP 服务尚未实测；后面的 8-rank 表来...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Thu Jul 23 2026 10:00:00 GMT+0800">
-                
-                    2026-07-23
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/23/tokenspeed-05-tp-dp-pp-ep/">阅读全文<span class="seo-reader-text">第五课 TP DP PP EP 分别把什么分给 GPU</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/22/tokenspeed-04-row-column-tp/">
-                            第四课 从源码理解 Column Parallel 和 Row Parallel
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             第四课 从源码理解 Column Parallel 和 Row Parallel
-TP 把同一层的计算分给多张卡。Column parallel 和 row parallel 是线性层实现 TP 的两种切分方式。 本课先弄清输入、输出和权重的形状，再读 TokenSpeed 的类，最后对照双卡实测结果。
-源码版本固定为 8289d0f4a9e122cec9ad7bc7bbb843fd9ad...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Wed Jul 22 2026 10:00:00 GMT+0800">
-                
-                    2026-07-22
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/22/tokenspeed-04-row-column-tp/">阅读全文<span class="seo-reader-text">第四课 从源码理解 Column Parallel 和 Row Parallel</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/21/tokenspeed-03-single-multi-node/">
-                            第三课 从单机双卡到两机双卡
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             第三课 从单机双卡到两机双卡
-前两课已经在一台机器的两张 GPU 上验证了通信。本课解释把两个进程放到不同机器后，有哪些变化，并提供启动模板。当前没有第二个节点参与测试，因此本课没有跨机器的实测输出。
-返回教程入口。
- 1 先分清三个层次
-
-
-
-层次
-例子
-负责什么
-
-
-
-
-模型如何分工
-张量并行、流水线并行、专家并行
-决定哪张卡计算什么、需要交换什么
-
-
-通信操作与实现
-AllReduc...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Tue Jul 21 2026 10:00:00 GMT+0800">
-                
-                    2026-07-21
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/21/tokenspeed-03-single-multi-node/">阅读全文<span class="seo-reader-text">第三课 从单机双卡到两机双卡</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/20/tokenspeed-02-collectives/">
-                            第二课 用真实输出区分四种通信操作
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             第二课 用真实输出区分四种通信操作
-上一课的 AllReduce 把多个部分结果相加，并把完整结果交给每个参与者。本课再看三种操作：AllGather、ReduceScatter、AllToAll。关键是看清楚输出的每个数字来自哪里。
-代码：02_collectives.py。完整日志：02_tokenspeed.log。返回教程入口。
- 1 运行命令与完整数值输出
-12cd /home/...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Mon Jul 20 2026 10:00:00 GMT+0800">
-                
-                    2026-07-20
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/20/tokenspeed-02-collectives/">阅读全文<span class="seo-reader-text">第二课 用真实输出区分四种通信操作</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/19/sglang-dual-gpu-attention/">
-                            SGLang 双卡 Attention 图解：一个 token 怎样从 QKV 走到输出
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             SGLang 双卡 Attention 图解：一个 token 怎样从 QKV 走到输出
-假设模型已经读过「我」「喜欢」，这一步要计算「猫」的隐藏状态。两张 GPU 都拿到「猫」的完整输入向量，各自用不同的投影权重计算一组 attention head。下面从 rank 0 的一个头出发，追踪它怎样读历史、生成两个数，又怎样与另一张卡的结果合成一层 Attention 的输出。
- 1. 两...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sun Jul 19 2026 20:18:31 GMT+0800">
-                
-                    2026-07-19
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/SGLang/">SGLang</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/SGLang-LLM-Attention/">SGLang, LLM, Attention</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/19/sglang-dual-gpu-attention/">阅读全文<span class="seo-reader-text">SGLang 双卡 Attention 图解：一个 token 怎样从 QKV 走到输出</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-            <li class="home-article-item">
-
-                
-
-                
-
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
-                    <h3 class="home-article-title">
-                        <a href="/2026/07/19/tokenspeed-01-allreduce/">
-                            第一课 为什么大模型需要 AllReduce
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                             第一课 为什么大模型需要 AllReduce
-本课回答一个问题：一个线性层被拆给两张 GPU 后，为什么每张卡算完自己的部分，还没有得到完整答案？
-代码：01_allreduce.py。实测日志：01_tokenspeed.log。返回教程入口。
- 1 从一个可以手算的线性层开始
-大模型里有很多线性层。先省略偏置，把一层写成：
-
-
- 是输入数字组成的向量， 是模型权重矩阵， 是输出。我们选...
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Sun Jul 19 2026 10:00:00 GMT+0800">
-                
-                    2026-07-19
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/LLM/">LLM</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/LLM-TokenSpeed-%E5%88%86%E5%B8%83%E5%BC%8F%E6%8E%A8%E7%90%86-%E9%80%9A%E4%BF%A1/">LLM, TokenSpeed, 分布式推理, 通信</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/07/19/tokenspeed-01-allreduce/">阅读全文<span class="seo-reader-text">第一课 为什么大模型需要 AllReduce</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
-    </ul>
-
-    <div class="home-paginator px-7 py-5">
-        <div class="paginator">
-	<span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><a class="page-number" href="/page/3/">3</a><span class="space">&hellip;</span><a class="page-number" href="/page/8/">8</a><a class="extend next" rel="next" href="/page/2/"><i class="fa-regular fa-angle-right"></i></a>
+<div class="paginator">
+	
 </div>
   
-    </div>
-</div>
-
 			</div>
 
 			
@@ -1412,7 +957,7 @@ AllReduc...
               <span>2022</span>
               -
             
-            2026&nbsp;&nbsp;<i class="fa-solid fa-heart fa-beat" style="--fa-animation-duration: 0.5s; color: #f54545"></i>&nbsp;&nbsp;<a href="/">鱿鱼圈</a>
+            2026&nbsp;&nbsp;<i class="fa-solid fa-heart fa-beat" style="--fa-animation-duration: 0.5s; color: #f54545"></i>&nbsp;&nbsp;<a href="/">Yanqi Yu</a>
             
                 
                 <p class="post-count space-x-0.5">
@@ -1603,7 +1148,6 @@ AllReduc...
         }),
     );
 </script>
-
 
 
 
