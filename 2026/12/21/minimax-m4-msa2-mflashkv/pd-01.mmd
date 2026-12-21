@@ -1,0 +1,25 @@
+flowchart TB
+  subgraph cards["PD 分离"]
+    direction LR
+    P["Prefill GPU · HBM<br/>活跃请求的完整 Main KV<br/>全历史压缩 Indexer K"]:::gpu
+    D["Decode GPU · HBM<br/>全历史压缩 Indexer K<br/>前两层主 KV、首块和局部块<br/>每卡全局 LRU 池的热点主 KV"]:::gpu
+    P -->|"GPU 间 RDMA<br/>预热热点主 KV"| D
+  end
+  S[("共享 SSD 池 · 按 4 KiB 跨多盘存储<br/>已写回的完整历史 Main KV 和压缩 Indexer K<br/>各 Prefill 和 Decode 节点均可访问")]:::disk
+  P -->|"写回新增 KV 和索引"| S
+  S -->|"加载命中前缀"| P
+  D -->|"写回生成的历史"| S
+  S -->|"按层补读缺页"| D
+  I["完整压缩 Indexer K 初始化<br/>论文未明确传输路径"]:::unknown
+  I -.-> D
+  classDef unknown fill:#f5f0ff,stroke:#725193,color:#59377d,stroke-dasharray:5 4,stroke-width:2px
+  linkStyle 5 stroke:#725193,stroke-width:3px,stroke-dasharray:7 5
+  linkStyle 0 stroke:#00796f,stroke-width:3px
+  linkStyle 1,3 stroke:#a45b26,stroke-width:2.5px
+  linkStyle 2,4 stroke:#1d69a0,stroke-width:2.5px
+  classDef gpu fill:#10364b,stroke:#10364b,color:#ffffff,stroke-width:2px
+  classDef disk fill:#fff1df,stroke:#b76c34,color:#713907,stroke-width:2px
+  classDef hot fill:#e3f6f1,stroke:#0a8176,color:#005c55,stroke-width:2px
+  classDef write fill:#fff8ee,stroke:#c38855,color:#743a12,stroke-width:1.5px
+  classDef base fill:#eff6fb,stroke:#7095b1,color:#173b52,stroke-width:1.5px
+  classDef choice fill:#f4f9fc,stroke:#426b88,color:#123d5b,stroke-width:2px

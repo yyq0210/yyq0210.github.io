@@ -1,0 +1,20 @@
+flowchart TB
+  A["首轮 A · 输入 128K<br/>Prefill 计算整个输入"]:::gpu
+  A -->|"写回 128K 输入历史"| S[("共享 SSD 池<br/>已写回的输入和回答共 129K")]:::disk
+  A -->|"热页直送"| D["Decode 生成 1K 回答<br/>按层补读所需的冷页"]:::hot
+  D -->|"写回 1K 输出历史"| S
+  S --> T["会话暂停，写回完成后释放显存"]:::base
+  T --> B["第二轮 B 换到新 Prefill 节点<br/>沿用完整对话，再问 2K"]:::gpu
+  B --> P["从 SSD 加载命中的 129K 主 KV 和索引<br/>只为新增 2K 运行前向"]:::base
+  P -->|"只写回新增的 2K"| W[("共享 SSD 池<br/>本轮输入历史共 131K")]:::disk
+  P -->|"预热本轮选中的热页"| V["Decode HBM<br/>可再次选中首轮历史块 B80"]:::hot
+  W -->|"未命中时按页补读"| V
+  linkStyle 0,2,6 stroke:#a45b26,stroke-width:2.5px
+  linkStyle 1,7 stroke:#00796f,stroke-width:2.5px
+  linkStyle 8 stroke:#1d69a0,stroke-width:2.5px
+  classDef gpu fill:#10364b,stroke:#10364b,color:#ffffff,stroke-width:2px
+  classDef disk fill:#fff1df,stroke:#b76c34,color:#713907,stroke-width:2px
+  classDef hot fill:#e3f6f1,stroke:#0a8176,color:#005c55,stroke-width:2px
+  classDef write fill:#fff8ee,stroke:#c38855,color:#743a12,stroke-width:1.5px
+  classDef base fill:#eff6fb,stroke:#7095b1,color:#173b52,stroke-width:1.5px
+  classDef choice fill:#f4f9fc,stroke:#426b88,color:#123d5b,stroke-width:2px

@@ -1,0 +1,19 @@
+flowchart TB
+  P["Prefill 完成 · GPU HBM<br/>当前请求的完整主 KV 和压缩索引 K"]:::gpu
+  P -->|"路径一 · 保存新增历史"| W["收集本轮新增位置的<br/>Main KV 和压缩 Indexer K"]:::write
+  W -->|"异步写回"| S[("共享 SSD 池<br/>保留可恢复的历史")]:::disk
+  P -->|"路径二 · 预热 Decode"| Q["取最后至多 512 个新 Query<br/>各自选出的 Top-k 块号"]:::hot
+  Q --> R["按块去重，记录最后入选位置<br/>超出配额时优先保留近期入选块"]:::hot
+  R --> F["从 Prefill HBM 提取热点主 KV"]:::hot
+  F -->|"GPU 到 GPU 的 RDMA"| D["Decode HBM<br/>安装热页并合并已有副本"]:::gpu
+  D --> A["Decode 从 HBM 按名单读取主 KV"]:::gpu
+  S -->|"仅在显存缺页时补读"| A
+  linkStyle 0,1 stroke:#a45b26,stroke-width:2.5px
+  linkStyle 2,3,4,5 stroke:#00796f,stroke-width:2.5px
+  linkStyle 7 stroke:#1d69a0,stroke-width:2.5px
+  classDef gpu fill:#10364b,stroke:#10364b,color:#ffffff,stroke-width:2px
+  classDef disk fill:#fff1df,stroke:#b76c34,color:#713907,stroke-width:2px
+  classDef hot fill:#e3f6f1,stroke:#0a8176,color:#005c55,stroke-width:2px
+  classDef write fill:#fff8ee,stroke:#c38855,color:#743a12,stroke-width:1.5px
+  classDef base fill:#eff6fb,stroke:#7095b1,color:#173b52,stroke-width:1.5px
+  classDef choice fill:#f4f9fc,stroke:#426b88,color:#123d5b,stroke-width:2px

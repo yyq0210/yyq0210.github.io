@@ -1,0 +1,18 @@
+flowchart TD
+  A["当前层 Indexer 扫描显存中的压缩 K<br/>选中历史块 B80"]:::gpu
+  A --> Q{"B80 已在 Decode HBM<br/>并且可用吗？"}:::choice
+  Q -->|"命中"| H["使用已有槽位<br/>无须向 SSD 发读请求"]:::hot
+  Q -->|"缺页"| R["规划器合并重复请求<br/>为 B80 预留 HBM 槽位"]:::base
+  R --> S[("共享 SSD 池<br/>读取一页主 KV")]:::disk
+  S -->|"4 KiB"| F["检查完成状态<br/>确认页面在预留槽位可见"]:::base
+  H --> B["本层所需页全部就绪<br/>各 Query 仍用自己的块表"]:::gpu
+  F --> B
+  B --> C["主注意力用本层 Q 重新打分并读出"]:::hot
+  linkStyle 1,5 stroke:#00796f,stroke-width:2.5px
+  linkStyle 2,3,4,6 stroke:#1d69a0,stroke-width:2.5px
+  classDef gpu fill:#10364b,stroke:#10364b,color:#ffffff,stroke-width:2px
+  classDef disk fill:#fff1df,stroke:#b76c34,color:#713907,stroke-width:2px
+  classDef hot fill:#e3f6f1,stroke:#0a8176,color:#005c55,stroke-width:2px
+  classDef write fill:#fff8ee,stroke:#c38855,color:#743a12,stroke-width:1.5px
+  classDef base fill:#eff6fb,stroke:#7095b1,color:#173b52,stroke-width:1.5px
+  classDef choice fill:#f4f9fc,stroke:#426b88,color:#123d5b,stroke-width:2px
