@@ -41,6 +41,10 @@ h2{margin:0 0 1rem;padding-bottom:.5em;border-bottom:1px solid var(--line);color
 h2>span{margin-right:.4rem;font-size:.95em}
 p{margin:0 0 .65rem}
 .about p{line-height:1.5}
+.org-inline{display:inline;white-space:nowrap}
+.org-icon{display:inline-block;width:1.05em;height:1.05em;margin:0 .2em 0 .05em;vertical-align:-.18em;object-fit:contain}
+.org-icon-longcat{width:1.2em;height:1.2em;vertical-align:-.22em}
+.org-icon-xhs{border-radius:.18em}
 .contact-note{color:#626b72;font-size:1rem}
 .section-heading{position:relative}
 .section-heading h2{padding-right:8rem}
