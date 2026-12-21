@@ -25,6 +25,7 @@
         <a href="#publications">Publications</a>
         <a href="#education">Education</a>
         <a href="#experience">Experience</a>
+        <a href="#awards">Awards</a>
         <a href="/blog/">Blog</a>
       </div>
     </nav>
@@ -210,6 +211,24 @@
         </div>
       </section>
 
+      <section id="awards">
+        <h2><span aria-hidden="true">🏆</span> Awards</h2>
+        <div class="entry">
+          <div class="entry-top">
+            <h3>第48届 ICPC 亚洲区预赛铜奖</h3>
+            <span class="date">2023 · 沈阳</span>
+          </div>
+          <p class="role">The 48th ICPC Asia Regional Contest · Bronze Medal</p>
+        </div>
+        <div class="entry">
+          <div class="entry-top">
+            <h3>第10届 CCPC 全国邀请赛金奖</h3>
+            <span class="date">2024 · 山东</span>
+          </div>
+          <p class="role">The 10th CCPC National Invitational Contest · Gold Medal</p>
+        </div>
+      </section>
+
       <section id="open-source">
         <h2><span aria-hidden="true">🌱</span> Open Source &amp; Writing</h2>
         <div class="entry">
@@ -285,7 +304,7 @@
 
       var links = document.querySelectorAll('.nav-links a[href^="#"]');
       function setActive() {
-        var sections = ['about', 'publications', 'education', 'experience'];
+        var sections = ['about', 'publications', 'education', 'experience', 'awards'];
         var current = 'about';
         sections.forEach(function (id) {
           var el = document.getElementById(id);
